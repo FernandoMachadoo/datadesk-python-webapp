@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meus dados · DataDesk</title>
+    <meta name="description" content="Seus arquivos CSV e relatórios no DataDesk." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="js/theme-init.js"></script>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+    <header class="masthead">
+      <div class="masthead__inner">
+        <a class="masthead__brand" href="datasets.html">DataDesk</a>
+        <div class="masthead__actions">
+          <span class="masthead__user muted" id="user-name"></span>
+          <button class="icon-btn" type="button" data-theme-toggle aria-label="Alternar tema"></button>
+          <button class="btn btn--link" id="logout" type="button">Sair</button>
+        </div>
+      </div>
+    </header>
+    <aside class="demo-banner" id="demo-banner" aria-label="Modo demonstração" hidden>
+      <div class="demo-banner__inner">
+        <p><span class="demo-banner__tag">Modo demonstração</span> Dados fictícios, somente leitura.</p>
+        <a class="btn btn--small btn--primary" href="entrar.html?modo=cadastro"><span>Criar conta<span class="demo-banner__long"> grátis</span></span></a>
+      </div>
+    </aside>
+
+    <main class="page" id="main">
+      <h1 class="page__title reveal" id="page-title">Meus dados</h1>
+      <p class="page__lead reveal" data-i="1">Arquivos CSV de até 2 MB e 50 mil linhas.</p>
+
+      <section class="dropzone" id="dropzone" aria-label="Enviar arquivo" hidden>
+        <div>
+          <strong>Solte um arquivo aqui</strong>
+          <span class="muted">O relatório fica pronto em segundos.</span>
+        </div>
+        <div class="dropzone__actions">
+          <input id="file-input" type="file" accept=".csv" hidden />
+          <button class="btn btn--primary" id="pick-file" type="button">Escolher arquivo</button>
+          <button class="btn" id="use-sample" type="button">Usar dados de exemplo</button>
+        </div>
+      </section>
+      <p class="error" id="upload-error" role="alert" hidden></p>
+
+      <div id="shelf">
+        <div data-state></div>
+        <div data-content hidden>
+          <ul class="shelf" id="dataset-list"></ul>
+          <div class="empty muted" id="empty-state" hidden>
+            <strong>Nenhum arquivo por aqui ainda</strong>
+            Envie um CSV ou comece com os dados de exemplo.
+          </div>
+        </div>
+      </div>
+
+      <section class="account" id="account" aria-labelledby="account-title" hidden>
+        <h2 id="account-title">Sua conta</h2>
+        <p class="muted">Excluir a conta apaga seu cadastro e todos os arquivos enviados. <a href="privacidade.html">Privacidade</a></p>
+        <button class="btn btn--small btn--danger" type="button" data-account-open aria-expanded="false" aria-controls="account-form">Excluir minha conta</button>
+        <form class="account__form" id="account-form" hidden>
+          <label class="field">
+            Esta ação não pode ser desfeita. Para confirmar, digite EXCLUIR
+            <input name="confirmation" autocomplete="off" autocapitalize="characters" spellcheck="false" />
+          </label>
+          <p class="error" role="alert" hidden></p>
+          <div class="account__actions">
+            <button class="btn btn--small btn--danger-solid" type="submit" disabled>Excluir definitivamente</button>
+            <button class="btn btn--small" type="button" data-account-cancel>Cancelar</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <div class="wrap wrap--foot">
+      <footer class="colophon muted">
+        <span>Projeto de portfólio. O relatório de exemplo usa dados fictícios.</span>
+        <a href="privacidade.html">Privacidade</a>
+      </footer>
+    </div>
+
+    <div class="progress" id="progress" hidden>
+      <div class="progress__card" role="group" aria-labelledby="progress-title" tabindex="-1">
+        <h2 id="progress-title">Preparando seu relatório</h2>
+        <ol>
+          <li>Lendo o arquivo</li>
+          <li>Detectando os tipos de cada coluna</li>
+          <li>Calculando as estatísticas</li>
+          <li>Salvando o relatório</li>
+        </ol>
+      </div>
+    </div>
+    <script type="module" src="js/datasets-page.js"></script>
+  </body>
+</html>

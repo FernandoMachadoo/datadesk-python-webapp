@@ -1,0 +1,801 @@
+data;pedido;regiao;categoria;produto;quantidade;preco_unitario;desconto;receita;lucro
+08/08/2025;PED-10000;Sudeste;Móveis;Estante;1;552,48;0;552,48;99,45
+07/06/2025;PED-10001;Sudeste;Móveis;Mesa de escritório;1;1246,33;0;1246,33;224,34
+12/04/2025;PED-10002;Sul;Móveis;Estante;1;564,32;5;536,10;83,10
+11/06/2025;PED-10003;Sudeste;Papelaria;Caneta (caixa);3;45,18;10;121,99;35,38
+04/04/2026;PED-10004;Sul;Móveis;Estante;2;552,85;10;995,13;129,37
+08/12/2025;PED-10005;Nordeste;Papelaria;Organizador;7;76,05;5;505,73;159,30
+14/10/2025;PED-10006;Nordeste;Tecnologia;Monitor 27;2;1581,01;0;3162,02;379,44
+01/05/2026;PED-10007;Sul;Papelaria;Papel A4 (resma);2;30,78;5;58,48;18,42
+17/08/2025;PED-10008;Sudeste;Papelaria;Organizador;11;70,87;10;701,61;203,47
+01/05/2026;PED-10009;Sul;Tecnologia;Teclado mecânico;4;401,89;0;1607,56;192,91
+25/10/2025;PED-10010;Nordeste;Papelaria;Caderno;5;28,41;15;120,74;32,00
+17/07/2025;PED-10011;Sudeste;Tecnologia;Teclado mecânico;4;413,93;10;1490,15;104,31
+26/02/2025;PED-10012;Nordeste;Papelaria;Caneta (caixa);7;44,51;5;295,99;93,24
+12/10/2025;PED-10013;Nordeste;Tecnologia;Monitor 27;3;1684,06;0;5052,18;606,26
+07/09/2025;PED-10014;Sudeste;Móveis;Cadeira ergonômica;2;904,11;0;1808,22;325,48
+20/12/2025;PED-10015;Sudeste;Tecnologia;Notebook;3;4347,22;0;13041,66;1565,00
+06/02/2026;PED-10016;Sul;Tecnologia;Notebook;4;4256,17;5;16173,45;1536,48
+11/01/2026;PED-10017;Norte;Móveis;Cadeira ergonômica;4;859,94;0;3439,76;619,16
+29/03/2025;PED-10018;Norte;Papelaria;Caderno;10;26,67;0;266,70;90,68
+28/04/2025;PED-10019;Sul;Tecnologia;Teclado mecânico;4;404,16;5;1535,81;145,90
+21/10/2025;PED-10020;Sudeste;Tecnologia;Notebook;3;4403,35;5;12549,55;1192,21
+06/05/2025;PED-10021;Sudeste;Móveis;Estante;1;574,46;0;574,46;103,40
+26/04/2026;PED-10022;Sul;Papelaria;Papel A4 (resma);3;31,54;0;94,62;32,17
+19/03/2026;PED-10023;Sul;Tecnologia;Monitor 27;2;1700,50;5;3230,95;306,94
+14/06/2025;PED-10024;Nordeste;Tecnologia;Teclado mecânico;1;432,18;5;410,57;39,00
+07/02/2026;PED-10025;Nordeste;Papelaria;Organizador;12;77,61;0;931,32;316,65
+29/03/2025;PED-10026;Sudeste;Tecnologia;Teclado mecânico;1;419,14;15;356,27;16,03
+15/01/2026;PED-10027;Centro-Oeste;Papelaria;Caderno;12;28,70;5;327,18;103,06
+04/10/2025;PED-10028;Nordeste;Papelaria;Caderno;12;27,71;5;315,89;99,51
+17/03/2025;PED-10029;Sudeste;Móveis;Cadeira ergonômica;4;917,28;0;3669,12;660,44
+23/12/2025;PED-10030;Sudeste;Tecnologia;Teclado mecânico;2;399,90;15;679,83;30,59
+20/11/2025;PED-10031;Norte;Papelaria;Organizador;4;76,41;0;305,64;103,92
+06/06/2025;PED-10032;Sudeste;Tecnologia;Teclado mecânico;4;434,04;0;1736,16;208,34
+24/08/2025;PED-10033;Nordeste;Tecnologia;Headset;2;310,99;10;559,78;39,18
+30/04/2026;PED-10034;Nordeste;Papelaria;Caderno;3;27,08;5;77,18;24,31
+10/04/2025;PED-10035;Sul;Móveis;Estante;4;575,92;0;2303,68;414,66
+24/02/2025;PED-10036;Nordeste;Móveis;Cadeira ergonômica;4;895,49;0;3581,96;644,75
+31/12/2025;PED-10037;Nordeste;Tecnologia;Monitor 27;4;1651,35;5;6275,13;596,14
+26/06/2025;PED-10038;Centro-Oeste;Tecnologia;Teclado mecânico;2;434,28;0;868,56;104,23
+13/09/2025;PED-10039;Sudeste;Tecnologia;Monitor 27;2;1677,96;0;3355,92;402,71
+02/05/2025;PED-10040;Sudeste;Papelaria;Papel A4 (resma);3;33,50;0;100,50;34,17
+23/03/2025;PED-10041;Norte;Papelaria;Caneta (caixa);4;43,48;5;165,22;52,04
+19/09/2025;PED-10042;Sudeste;Tecnologia;Teclado mecânico;3;399,82;10;1079,51;75,57
+12/02/2026;PED-10043;Sul;Tecnologia;Teclado mecânico;1;403,74;0;403,74;48,45
+30/03/2025;PED-10044;Centro-Oeste;Tecnologia;Notebook;2;4201,29;0;8402,58;1008,31
+19/04/2026;PED-10045;Sudeste;Papelaria;Papel A4 (resma);9;33,34;10;270,05;78,31
+09/08/2025;PED-10046;Sudeste;Tecnologia;Monitor 27;1;1611,87;0;1611,87;193,42
+29/03/2026;PED-10047;Sudeste;Móveis;Cadeira ergonômica;1;885,89;0;885,89;159,46
+26/09/2025;PED-10048;Sudeste;Papelaria;Caneta (caixa);12;43,82;0;525,84;178,79
+04/07/2025;PED-10049;Sul;Móveis;Mesa de escritório;2;1213,96;10;2185,13;284,07
+09/07/2025;PED-10050;Sudeste;Papelaria;Papel A4 (resma);1;32,75;10;29,48;8,55
+14/11/2025;PED-10051;Sudeste;Móveis;Mesa de escritório;4;1259,41;10;4533,88;589,40
+13/09/2025;PED-10052;Norte;Tecnologia;Monitor 27;3;1600,27;15;4080,69;183,63
+22/04/2025;PED-10053;Centro-Oeste;Papelaria;Caderno;1;26,80;15;22,78;6,04
+03/10/2025;PED-10054;Centro-Oeste;Móveis;Estante;3;565,53;15;1442,10;151,42
+17/10/2025;PED-10055;Sudeste;Móveis;Mesa de escritório;3;1297,26;10;3502,60;455,34
+06/02/2025;PED-10056;Sudeste;Papelaria;Caneta (caixa);1;44,26;0;44,26;15,05
+08/11/2025;PED-10057;Nordeste;Móveis;Estante;1;546,79;0;546,79;98,42
+19/12/2025;PED-10058;Sudeste;Tecnologia;Teclado mecânico;2;402,55;10;724,59;50,72
+02/05/2025;PED-10059;Nordeste;Papelaria;Organizador;12;77,59;0;931,08;316,57
+03/01/2026;PED-10060;Centro-Oeste;Móveis;Estante;4;573,10;10;2063,16;268,21
+18/11/2025;PED-10061;Nordeste;Tecnologia;Notebook;2;4121,59;0;8243,18;989,18
+27/08/2025;PED-10062;Sul;Móveis;Mesa de escritório;1;1255,65;15;1067,30;112,07
+05/07/2025;PED-10063;Nordeste;Tecnologia;Notebook;1;4368,50;0;4368,50;524,22
+25/10/2025;PED-10064;Sudeste;Papelaria;Papel A4 (resma);4;31,14;15;105,88;28,06
+04/11/2025;PED-10065;Centro-Oeste;Tecnologia;Headset;3;318,28;10;859,36;60,16
+28/05/2025;PED-10066;Sudeste;Papelaria;Papel A4 (resma);12;32,62;10;352,30;102,17
+17/01/2025;PED-10067;Norte;Móveis;Mesa de escritório;1;1263,83;15;1074,26;112,80
+15/02/2026;PED-10068;Sul;Tecnologia;Headset;1;325,29;10;292,76;20,49
+15/06/2026;PED-10069;Sudeste;Papelaria;Caderno;2;28,90;5;54,91;17,30
+10/09/2025;PED-10070;Sudeste;Papelaria;Caneta (caixa);2;43,39;10;78,10;22,65
+27/08/2025;PED-10071;Centro-Oeste;Papelaria;Papel A4 (resma);12;31,57;5;359,90;113,37
+31/10/2025;PED-10072;Norte;Móveis;Cadeira ergonômica;4;881,58;15;2997,37;314,72
+18/08/2025;PED-10073;Sudeste;Tecnologia;Teclado mecânico;3;434,24;0;1302,72;156,33
+27/05/2025;PED-10074;Sudeste;Móveis;Estante;3;535,64;5;1526,57;236,62
+20/12/2025;PED-10075;Nordeste;Tecnologia;Headset;1;303,20;0;303,20;36,38
+18/07/2025;PED-10076;Norte;Papelaria;Caneta (caixa);7;45,05;0;315,35;107,22
+21/03/2026;PED-10077;Nordeste;Tecnologia;Notebook;4;4477,77;10;16119,97;1128,40
+20/02/2026;PED-10078;Sudeste;Móveis;Estante;2;568,09;0;1136,18;204,51
+17/05/2026;PED-10079;Sul;Papelaria;Caneta (caixa);6;44,02;0;264,12;89,80
+14/06/2026;PED-10080;Sudeste;Tecnologia;Monitor 27;4;1587,26;15;5396,68;242,85
+03/06/2025;PED-10081;Sul;Papelaria;Organizador;8;77,01;5;585,28;184,36
+30/11/2025;PED-10082;Sudeste;Móveis;Cadeira ergonômica;1;873,92;0;873,92;157,31
+11/12/2025;PED-10083;Sudeste;Papelaria;Organizador;12;74,18;5;845,65;266,38
+06/03/2026;PED-10084;Sudeste;Tecnologia;Teclado mecânico;2;402,89;0;805,78;96,69
+16/01/2026;PED-10085;Centro-Oeste;Tecnologia;Teclado mecânico;1;404,34;5;384,12;36,49
+10/05/2026;PED-10086;Sudeste;Tecnologia;Headset;4;323,34;10;1164,02;81,48
+12/06/2026;PED-10087;Sudeste;Móveis;Cadeira ergonômica;2;891,99;15;1516,38;159,22
+09/04/2026;PED-10088;Sudeste;Papelaria;Organizador;1;70,31;0;70,31;23,91
+21/05/2026;PED-10089;Norte;Papelaria;Papel A4 (resma);11;31,21;15;291,81;77,33
+12/03/2026;PED-10090;Sul;Móveis;Mesa de escritório;2;1226,12;0;2452,24;441,40
+03/01/2025;PED-10091;Sudeste;Tecnologia;Headset;3;314,48;0;943,44;113,21
+19/06/2025;PED-10092;Nordeste;Móveis;Mesa de escritório;3;1184,86;0;3554,58;639,82
+30/01/2026;PED-10093;Sudeste;Tecnologia;Teclado mecânico;4;437,86;0;1751,44;210,17
+09/02/2026;PED-10094;Nordeste;Papelaria;Papel A4 (resma);4;30,42;0;121,68;41,37
+09/11/2025;PED-10095;Sudeste;Móveis;Cadeira ergonômica;2;866,04;0;1732,08;311,77
+07/05/2026;PED-10096;Sul;Móveis;Estante;2;582,20;5;1106,18;171,46
+25/01/2026;PED-10097;Centro-Oeste;Papelaria;Caneta (caixa);1;43,71;10;39,34;11,41
+20/02/2025;PED-10098;Sudeste;Móveis;Mesa de escritório;3;1268,86;0;3806,58;685,18
+11/08/2025;PED-10099;Nordeste;Móveis;Estante;1;549,46;15;467,04;49,04
+03/09/2025;PED-10100;Sudeste;Tecnologia;Monitor 27;1;1613,67;0;1613,67;193,64
+05/05/2026;PED-10101;Sudeste;Papelaria;Caneta (caixa);5;46,45;5;220,64;69,50
+13/02/2026;PED-10102;Centro-Oeste;Móveis;Estante;2;550,11;15;935,19;98,19
+02/02/2025;PED-10103;Sudeste;Tecnologia;Headset;1;308,89;0;308,89;37,07
+04/03/2026;PED-10104;Sudeste;Papelaria;Papel A4 (resma);6;33,46;10;180,68;52,40
+04/03/2026;PED-10105;Sudeste;Papelaria;Papel A4 (resma);12;32,82;15;334,76;88,71
+02/03/2025;PED-10106;Sul;Papelaria;Caderno;8;29,27;5;222,45;70,07
+18/05/2026;PED-10107;Centro-Oeste;Papelaria;Caneta (caixa);3;42,79;15;109,11;28,91
+07/02/2026;PED-10108;Sudeste;Móveis;Cadeira ergonômica;3;886,51;10;2393,58;311,17
+28/05/2025;PED-10109;Sudeste;Papelaria;Caneta (caixa);11;42,90;10;424,71;123,17
+06/05/2025;PED-10110;Norte;Tecnologia;Notebook;3;4353,58;0;13060,74;1567,29
+06/11/2025;PED-10111;Sudeste;Papelaria;Organizador;3;73,38;10;198,13;57,46
+19/06/2025;PED-10112;Nordeste;Tecnologia;Notebook;3;4211,33;10;11370,59;795,94
+30/06/2025;PED-10113;Sudeste;Tecnologia;Headset;2;301,80;0;603,60;72,43
+15/12/2025;PED-10114;Sudeste;Tecnologia;Headset;2;310,23;0;620,46;74,46
+27/03/2025;PED-10115;Sudeste;Tecnologia;Notebook;4;4464,61;0;17858,44;2143,01
+18/05/2026;PED-10116;Sudeste;Móveis;Mesa de escritório;1;1201,51;10;1081,36;140,58
+10/03/2025;PED-10117;Sudeste;Tecnologia;Monitor 27;3;1695,37;15;4323,19;194,54
+31/03/2025;PED-10118;Sudeste;Papelaria;Papel A4 (resma);6;31,49;0;188,94;64,24
+30/06/2025;PED-10119;Nordeste;Papelaria;Caneta (caixa);6;44,59;0;267,54;90,96
+01/08/2025;PED-10120;Sul;Móveis;Mesa de escritório;1;1228,61;5;1167,18;180,91
+02/05/2025;PED-10121;Sudeste;Tecnologia;Monitor 27;3;1635,12;0;4905,36;588,64
+26/09/2025;PED-10122;Sul;Móveis;Estante;3;555,19;0;1665,57;299,80
+23/06/2026;PED-10123;Sudeste;Tecnologia;Monitor 27;4;1601,11;0;6404,44;768,53
+03/05/2025;PED-10124;Sudeste;Móveis;Cadeira ergonômica;3;886,52;0;2659,56;478,72
+20/02/2025;PED-10125;Sudeste;Móveis;Mesa de escritório;3;1269,42;0;3808,26;685,49
+16/07/2025;PED-10126;Sudeste;Tecnologia;Notebook;4;4409,03;0;17636,12;2116,33
+14/04/2026;PED-10127;Sudeste;Móveis;Mesa de escritório;4;1188,70;15;4041,58;424,37
+08/04/2026;PED-10128;Sul;Móveis;Cadeira ergonômica;2;919,30;0;1838,60;330,95
+12/02/2025;PED-10129;Sudeste;Papelaria;Caneta (caixa);2;43,42;15;73,81;19,56
+25/05/2025;PED-10130;Nordeste;Papelaria;Caderno;6;26,93;10;145,42;42,17
+19/04/2026;PED-10131;Sudeste;Papelaria;Organizador;4;73,45;15;249,73;66,18
+08/11/2025;PED-10132;Sul;Móveis;Cadeira ergonômica;4;886,91;5;3370,26;522,39
+19/03/2026;PED-10133;Nordeste;Tecnologia;Monitor 27;4;1585,17;0;6340,68;760,88
+30/08/2025;PED-10134;Sudeste;Papelaria;Caderno;3;26,83;15;68,42;18,13
+20/02/2026;PED-10135;Centro-Oeste;Móveis;Estante;2;533,45;0;1066,90;192,04
+25/02/2026;PED-10136;Sudeste;Papelaria;Caneta (caixa);8;44,05;0;352,40;119,82
+20/02/2026;PED-10137;Sul;Móveis;Mesa de escritório;3;1197,69;10;3233,76;420,39
+04/04/2026;PED-10138;Norte;Móveis;Estante;4;543,67;0;2174,68;391,44
+20/06/2025;PED-10139;Sudeste;Tecnologia;Monitor 27;2;1672,53;0;3345,06;401,41
+10/05/2026;PED-10140;Sudeste;Móveis;Mesa de escritório;1;1256,90;0;1256,90;226,24
+14/10/2025;PED-10141;Sudeste;Tecnologia;Notebook;4;4402,31;0;17609,24;2113,11
+20/06/2026;PED-10142;Sudeste;Papelaria;Papel A4 (resma);2;31,82;0;63,64;21,64
+06/06/2026;PED-10143;Sudeste;Tecnologia;Teclado mecânico;3;429,79;15;1095,96;49,32
+28/04/2025;PED-10144;Sudeste;Papelaria;Organizador;6;76,93;0;461,58;156,94
+31/12/2025;PED-10145;Sudeste;Móveis;Cadeira ergonômica;3;872,53;10;2355,83;306,26
+13/06/2025;PED-10146;Sudeste;Papelaria;Caneta (caixa);10;46,48;0;464,80;158,03
+28/05/2026;PED-10147;Sul;Móveis;Cadeira ergonômica;1;902,30;15;766,95;80,53
+18/09/2025;PED-10148;Sudeste;Tecnologia;Notebook;3;4340,73;10;11719,97;820,40
+28/05/2026;PED-10149;Sudeste;Papelaria;Caneta (caixa);1;42,95;10;38,66;11,21
+21/05/2025;PED-10150;Sudeste;Móveis;Cadeira ergonômica;2;858,16;0;1716,32;308,94
+15/01/2026;PED-10151;Nordeste;Papelaria;Organizador;3;74,06;0;222,18;75,54
+17/02/2025;PED-10152;Nordeste;Papelaria;Organizador;1;73,08;5;69,43;21,87
+20/10/2025;PED-10153;Sudeste;Papelaria;Organizador;2;72,23;15;122,79;32,54
+14/08/2025;PED-10154;Nordeste;Papelaria;Papel A4 (resma);5;32,43;15;137,83;36,52
+23/03/2026;PED-10155;;Tecnologia;Teclado mecânico;2;402,59;10;724,66;50,73
+04/07/2025;PED-10156;Sudeste;Móveis;Estante;2;573,78;0;1147,56;206,56
+11/09/2025;PED-10157;Centro-Oeste;Papelaria;Organizador;11;77,12;15;721,07;191,08
+25/11/2025;PED-10158;Centro-Oeste;Tecnologia;Notebook;4;4495,95;0;17983,80;2158,06
+30/07/2025;PED-10159;Sul;Móveis;Estante;2;540,10;0;1080,20;194,44
+05/01/2026;PED-10160;Nordeste;Móveis;Cadeira ergonômica;1;849,21;15;721,83;75,79
+13/02/2025;PED-10161;Sudeste;Móveis;Cadeira ergonômica;3;863,24;10;2330,75;303,00
+03/03/2025;PED-10162;Sudeste;Papelaria;Organizador;4;71,80;0;287,20;97,65
+19/04/2026;PED-10163;Nordeste;Papelaria;Caderno;11;28,37;5;296,47;93,39
+26/03/2025;PED-10164;Sudeste;Papelaria;Caneta (caixa);6;44,66;0;267,96;91,11
+25/05/2026;PED-10165;Centro-Oeste;Móveis;Mesa de escritório;4;1283,57;10;4620,85;600,71
+23/03/2026;PED-10166;Nordeste;Móveis;Estante;3;558,26;0;1674,78;301,46
+08/06/2025;PED-10167;Sul;Papelaria;Caderno;5;27,08;0;135,40;46,04
+19/07/2025;PED-10168;Sudeste;Papelaria;Caderno;8;26,87;15;182,72;48,42
+20/05/2025;PED-10169;Norte;Tecnologia;Teclado mecânico;3;423,28;0;1269,84;152,38
+07/06/2025;PED-10170;Sudeste;Papelaria;Organizador;11;75,97;5;793,89;250,08
+09/02/2026;PED-10171;Sudeste;Papelaria;Papel A4 (resma);7;33,37;15;198,55;52,62
+07/05/2026;PED-10172;Sudeste;Móveis;Cadeira ergonômica;4;925,71;10;3332,56;433,23
+17/06/2026;PED-10173;Sudeste;Papelaria;Organizador;10;75,88;10;682,92;198,05
+21/08/2025;PED-10174;Centro-Oeste;Tecnologia;Monitor 27;4;1676,75;15;5700,95;256,54
+19/10/2025;PED-10175;Sul;Papelaria;Papel A4 (resma);3;31,47;15;80,25;21,27
+21/06/2025;PED-10176;Nordeste;Móveis;Mesa de escritório;2;1267,69;0;2535,38;456,37
+27/12/2025;PED-10177;Sudeste;Tecnologia;Monitor 27;2;1610,18;15;2737,31;123,18
+08/05/2025;PED-10178;Sudeste;Papelaria;Caneta (caixa);3;46,33;15;118,14;31,31
+11/07/2025;PED-10179;Sudeste;Móveis;Cadeira ergonômica;4;886,79;0;3547,16;638,49
+24/03/2026;PED-10180;Sul;Papelaria;Papel A4 (resma);3;31,22;15;79,61;21,10
+01/03/2026;PED-10181;Nordeste;Papelaria;Organizador;10;75,84;5;720,48;226,95
+26/01/2026;PED-10182;Nordeste;Papelaria;Caneta (caixa);11;43,31;5;452,59;142,57
+08/01/2026;PED-10183;Sudeste;Móveis;Mesa de escritório;4;1266,43;15;4305,86;452,12
+19/04/2026;PED-10184;Sul;Tecnologia;Notebook;4;4307,85;15;14646,69;659,10
+19/05/2025;PED-10185;Sudeste;Papelaria;Caderno;8;29,14;0;233,12;79,26
+28/11/2025;PED-10186;Sul;Móveis;Cadeira ergonômica;1;920,90;5;874,85;135,60
+18/02/2026;PED-10187;Sul;Tecnologia;Teclado mecânico;4;430,17;5;1634,65;155,29
+03/02/2026;PED-10188;Nordeste;Tecnologia;Notebook;3;4359,15;0;13077,45;1569,29
+17/09/2025;PED-10189;Centro-Oeste;Móveis;Mesa de escritório;3;1249,94;0;3749,82;674,97
+02/03/2026;PED-10190;Norte;Papelaria;Caneta (caixa);7;44,83;0;313,81;106,70
+18/03/2026;PED-10191;Sul;Papelaria;Caneta (caixa);9;45,99;0;413,91;140,73
+13/01/2026;PED-10192;Sul;Papelaria;Organizador;5;75,92;15;322,66;85,50
+12/04/2026;PED-10193;Sudeste;Tecnologia;Monitor 27;4;1680,93;5;6387,53;606,82
+28/10/2025;PED-10194;Sudeste;Papelaria;Papel A4 (resma);11;31,37;5;327,82;103,26
+05/01/2026;PED-10195;Sudeste;Móveis;Mesa de escritório;3;1283,95;0;3851,85;693,33
+08/12/2025;PED-10196;Sul;Tecnologia;Monitor 27;3;1671,97;0;5015,91;601,91
+04/06/2025;PED-10197;Sudeste;Móveis;Mesa de escritório;1;1249,73;0;1249,73;224,95
+14/10/2025;PED-10198;Centro-Oeste;Papelaria;Caneta (caixa);9;43,51;15;332,85;88,21
+20/03/2026;PED-10199;Sudeste;Papelaria;Papel A4 (resma);12;31,08;0;372,96;126,81
+07/10/2025;PED-10200;Sudeste;Papelaria;Caderno;4;28,92;5;109,90;34,62
+25/02/2025;PED-10201;Nordeste;Tecnologia;Monitor 27;2;1649,70;10;2969,46;207,86
+26/02/2026;PED-10202;Sul;Móveis;Mesa de escritório;4;1260,50;5;4789,90;742,43
+27/09/2025;PED-10203;Sudeste;Papelaria;Caderno;6;28,38;0;170,28;57,90
+15/02/2025;PED-10204;Nordeste;Papelaria;Papel A4 (resma);2;32,03;5;60,86;19,17
+25/04/2025;PED-10205;Sul;Móveis;Mesa de escritório;3;1189,71;15;3033,76;318,54
+25/10/2025;PED-10206;Sudeste;Tecnologia;Monitor 27;3;1637,19;10;4420,41;309,43
+20/07/2025;PED-10207;Sudeste;Tecnologia;Headset;3;321,56;0;964,68;115,76
+20/01/2026;PED-10208;Sudeste;Papelaria;Papel A4 (resma);12;31,36;10;338,69;98,22
+18/03/2025;PED-10209;Nordeste;Papelaria;Organizador;7;74,34;0;520,38;176,93
+02/04/2025;PED-10210;Sul;Móveis;Mesa de escritório;1;1275,84;10;1148,26;149,27
+02/01/2026;PED-10211;Sudeste;Papelaria;Caderno;11;28,37;15;265,26;70,29
+28/03/2025;PED-10212;;Móveis;Cadeira ergonômica;1;926,85;15;787,82;82,72
+29/04/2026;PED-10213;Sul;Móveis;Mesa de escritório;3;1284,94;0;3854,82;693,87
+05/08/2025;PED-10214;Sul;Tecnologia;Notebook;1;4439,65;5;4217,67;400,68
+20/05/2026;PED-10215;Nordeste;Tecnologia;Notebook;2;4289,44;5;8149,94;774,24
+15/03/2025;PED-10216;Sul;Tecnologia;Monitor 27;4;1568,29;15;5332,19;239,95
+19/06/2026;PED-10217;Centro-Oeste;Papelaria;Caneta (caixa);3;44,88;0;134,64;45,78
+23/06/2025;PED-10218;Centro-Oeste;Papelaria;Caneta (caixa);6;46,23;15;235,77;62,48
+26/04/2025;PED-10219;Sul;Papelaria;Papel A4 (resma);12;31,99;15;326,30;86,47
+30/06/2025;PED-10220;Sudeste;Papelaria;Caderno;1;29,07;15;24,71;6,55
+13/03/2025;PED-10221;Norte;Tecnologia;Monitor 27;4;1667,98;0;6671,92;800,63
+13/12/2025;PED-10222;Sudeste;Tecnologia;Monitor 27;1;1627,44;15;1383,32;62,25
+29/03/2026;PED-10223;Norte;Tecnologia;Headset;3;303,56;0;910,68;109,28
+19/01/2026;PED-10224;Centro-Oeste;Papelaria;Papel A4 (resma);12;33,53;0;402,36;136,80
+30/07/2025;PED-10225;Sudeste;Tecnologia;Monitor 27;4;1666,79;0;6667,16;800,06
+16/07/2025;PED-10226;Sudeste;Móveis;Mesa de escritório;2;1250,74;0;2501,48;450,27
+23/04/2025;PED-10227;Sudeste;Papelaria;Caneta (caixa);9;45,83;5;391,85;123,43
+17/03/2025;PED-10228;Sudeste;Papelaria;Organizador;12;77,19;0;926,28;314,94
+25/02/2025;PED-10229;Centro-Oeste;Tecnologia;Monitor 27;1;1698,12;5;1613,21;153,25
+24/11/2025;PED-10230;Sudeste;Tecnologia;Notebook;3;4465,59;10;12057,09;844,00
+10/11/2025;PED-10231;Sudeste;Móveis;Cadeira ergonômica;2;917,22;0;1834,44;330,20
+08/12/2025;PED-10232;Sudeste;Tecnologia;Monitor 27;4;1629,22;0;6516,88;782,03
+19/10/2025;PED-10233;Sul;Móveis;Mesa de escritório;3;1212,79;10;3274,53;425,69
+05/02/2025;PED-10234;Sul;Papelaria;Organizador;4;72,24;0;288,96;98,25
+01/06/2026;PED-10235;Sudeste;Papelaria;Caneta (caixa);1;44,27;0;44,27;15,05
+31/01/2025;PED-10236;Centro-Oeste;Móveis;Mesa de escritório;4;1238,37;0;4953,48;891,63
+13/01/2026;PED-10237;Sudeste;Papelaria;Caderno;10;27,25;0;272,50;92,65
+27/01/2026;PED-10238;Centro-Oeste;Tecnologia;Headset;3;324,44;15;827,32;37,23
+09/02/2025;PED-10239;Sudeste;Tecnologia;Teclado mecânico;1;434,16;0;434,16;52,10
+13/11/2025;PED-10240;Sudeste;Papelaria;Organizador;3;72,65;0;217,95;74,10
+31/01/2026;PED-10241;Nordeste;Tecnologia;Headset;1;309,09;0;309,09;37,09
+12/04/2025;PED-10242;Sudeste;Tecnologia;Monitor 27;2;1718,36;0;3436,72;412,41
+17/05/2026;PED-10243;Centro-Oeste;Papelaria;Caneta (caixa);4;43,10;10;155,16;45,00
+07/05/2026;PED-10244;Norte;Móveis;Mesa de escritório;4;1282,44;15;4360,30;457,83
+13/06/2026;PED-10245;Sul;Tecnologia;Monitor 27;3;1591,06;0;4773,18;572,78
+18/05/2025;PED-10246;Sudeste;Tecnologia;Monitor 27;2;1611,46;5;3061,77;290,87
+29/01/2025;PED-10247;Sudeste;Papelaria;Papel A4 (resma);3;31,23;0;93,69;31,85
+13/05/2026;PED-10248;Sudeste;Móveis;Estante;2;563,36;0;1126,72;202,81
+08/03/2026;PED-10249;Norte;Papelaria;Organizador;4;77,15;0;308,60;104,92
+25/09/2025;PED-10250;Norte;Móveis;Estante;2;586,80;0;1173,60;211,25
+11/11/2025;PED-10251;Sudeste;Tecnologia;Headset;3;300,26;5;855,74;81,30
+22/09/2025;PED-10252;Sudeste;Tecnologia;Monitor 27;2;1653,57;0;3307,14;396,86
+28/05/2025;PED-10253;Centro-Oeste;Móveis;Cadeira ergonômica;4;913,25;0;3653,00;657,54
+31/12/2025;PED-10254;Sul;Papelaria;Caneta (caixa);4;42,80;15;145,52;38,56
+21/09/2025;PED-10255;Sul;Papelaria;Caderno;6;27,54;15;140,45;37,22
+03/11/2025;PED-10256;Sudeste;Móveis;Mesa de escritório;3;1208,79;10;3263,73;424,28
+31/08/2025;PED-10257;Sul;Móveis;Mesa de escritório;1;1222,16;5;1161,05;179,96
+07/03/2025;PED-10258;Nordeste;Tecnologia;Monitor 27;3;1696,06;5;4833,77;459,21
+11/05/2026;PED-10259;Norte;Tecnologia;Notebook;4;4276,97;0;17107,88;2052,95
+25/11/2025;PED-10260;Sudeste;Móveis;Cadeira ergonômica;2;860,44;0;1720,88;309,76
+05/04/2026;PED-10261;Centro-Oeste;Móveis;Cadeira ergonômica;2;868,77;10;1563,79;203,29
+20/10/2025;PED-10262;Sudeste;Móveis;Mesa de escritório;1;1266,92;0;1266,92;228,05
+20/10/2025;PED-10263;Sudeste;Papelaria;Papel A4 (resma);2;31,70;0;63,40;21,56
+15/06/2025;PED-10264;Sul;Móveis;Estante;4;541,20;0;2164,80;389,66
+11/09/2025;PED-10265;Sudeste;Tecnologia;Notebook;1;4419,07;0;4419,07;530,29
+15/04/2026;PED-10266;Nordeste;Papelaria;Papel A4 (resma);9;30,57;10;247,62;71,81
+01/02/2026;PED-10267;Nordeste;Tecnologia;Headset;1;305,80;10;275,22;19,27
+08/08/2025;PED-10268;Sudeste;Móveis;Estante;2;555,56;5;1055,56;163,61
+28/05/2026;PED-10269;Sudeste;Papelaria;Caderno;11;28,34;15;264,98;70,22
+08/01/2026;PED-10270;Sul;Papelaria;Caderno;5;26,94;0;134,70;45,80
+03/06/2026;PED-10271;Sudeste;Tecnologia;Teclado mecânico;2;404,06;10;727,31;50,91
+21/05/2026;PED-10272;Sul;Papelaria;Caderno;9;29,21;5;249,75;78,67
+17/04/2025;PED-10273;Sul;Tecnologia;Headset;3;302,05;0;906,15;108,74
+19/07/2025;PED-10274;Nordeste;Tecnologia;Monitor 27;2;1658,01;0;3316,02;397,92
+30/11/2025;PED-10275;Nordeste;Papelaria;Organizador;1;72,09;0;72,09;24,51
+29/11/2025;PED-10276;Sudeste;Papelaria;Organizador;6;71,50;0;429,00;145,86
+08/08/2025;PED-10277;Sudeste;Tecnologia;Monitor 27;1;1593,66;0;1593,66;191,24
+21/08/2025;PED-10278;Centro-Oeste;Papelaria;Organizador;6;75,74;0;454,44;154,51
+20/06/2026;PED-10279;Sudeste;Papelaria;Caneta (caixa);11;44,34;15;414,58;109,86
+30/12/2025;PED-10280;Nordeste;Tecnologia;Notebook;4;4200,53;15;14281,80;642,68
+18/05/2026;PED-10281;Sudeste;Móveis;Cadeira ergonômica;1;889,81;10;800,83;104,11
+20/04/2026;PED-10282;Sudeste;Tecnologia;Notebook;4;4382,84;0;17531,36;2103,76
+22/07/2025;PED-10283;Sul;Tecnologia;Headset;1;318,90;5;302,95;28,78
+26/07/2025;PED-10284;Sudeste;Tecnologia;Monitor 27;4;1663,46;0;6653,84;798,46
+11/08/2025;PED-10285;Norte;Papelaria;Caneta (caixa);4;47,12;0;188,48;64,08
+01/07/2025;PED-10286;Centro-Oeste;Papelaria;Papel A4 (resma);5;32,12;5;152,57;48,06
+15/11/2025;PED-10287;Sul;Papelaria;Organizador;1;74,70;0;74,70;25,40
+14/01/2025;PED-10288;Sudeste;Móveis;Cadeira ergonômica;3;890,08;15;2269,70;238,32
+13/12/2025;PED-10289;Sul;Papelaria;Organizador;8;75,98;10;547,06;158,65
+22/11/2025;PED-10290;Sudeste;Papelaria;Caneta (caixa);6;47,15;0;282,90;96,19
+03/04/2025;PED-10291;Nordeste;Papelaria;Papel A4 (resma);9;33,24;5;284,20;89,52
+19/11/2025;PED-10292;Sul;Papelaria;Caneta (caixa);4;44,61;0;178,44;60,67
+27/12/2025;PED-10293;Nordeste;Tecnologia;Notebook;1;4423,68;0;4423,68;530,84
+03/12/2025;PED-10294;Centro-Oeste;Papelaria;Organizador;10;70,41;0;704,10;239,39
+06/11/2025;PED-10295;Centro-Oeste;Papelaria;Papel A4 (resma);9;32,05;0;288,45;98,07
+23/09/2025;PED-10296;Sul;Móveis;Cadeira ergonômica;1;848,08;0;848,08;152,65
+18/11/2025;PED-10297;Nordeste;Papelaria;Organizador;1;75,11;15;63,84;16,92
+07/08/2025;PED-10298;Sudeste;Papelaria;Papel A4 (resma);1;31,25;0;31,25;10,62
+02/06/2026;PED-10299;Sudeste;Móveis;Cadeira ergonômica;4;847,24;0;3388,96;610,01
+17/12/2025;PED-10300;Sudeste;Papelaria;Organizador;4;72,15;0;288,60;98,12
+19/12/2025;PED-10301;Centro-Oeste;Móveis;Cadeira ergonômica;4;872,53;10;3141,11;408,34
+06/05/2026;PED-10302;Sudeste;Papelaria;Caderno;7;28,49;10;179,49;52,05
+31/07/2025;PED-10303;Sudeste;Papelaria;Organizador;4;70,95;0;283,80;96,49
+21/05/2025;PED-10304;Sudeste;Papelaria;Papel A4 (resma);6;30,77;10;166,16;48,19
+14/08/2025;PED-10305;Sudeste;Papelaria;Caderno;6;28,15;5;160,45;50,54
+17/07/2025;PED-10306;Sudeste;Móveis;Cadeira ergonômica;1;875,89;0;875,89;157,66
+16/04/2025;PED-10307;Centro-Oeste;Móveis;Estante;2;563,08;5;1069,85;165,83
+30/03/2026;PED-10308;Sudeste;Móveis;Mesa de escritório;4;1224,73;10;4409,03;573,17
+03/06/2026;PED-10309;Centro-Oeste;Tecnologia;Monitor 27;2;1722,94;0;3445,88;413,51
+08/10/2025;PED-10310;Sudeste;Papelaria;Caneta (caixa);9;43,71;0;393,39;133,75
+21/03/2025;PED-10311;;Papelaria;Organizador;12;74,50;0;894,00;303,96
+15/02/2026;PED-10312;Sudeste;Papelaria;Caneta (caixa);11;46,76;0;514,36;174,88
+28/08/2025;PED-10313;Sudeste;Tecnologia;Teclado mecânico;3;402,69;0;1208,07;144,97
+18/02/2026;PED-10314;Centro-Oeste;Tecnologia;Headset;4;318,52;15;1082,97;48,73
+17/04/2025;PED-10315;Sudeste;Tecnologia;Notebook;3;4470,69;0;13412,07;1609,45
+10/02/2026;PED-10316;Sudeste;Móveis;Mesa de escritório;1;1200,53;0;1200,53;216,10
+30/12/2025;PED-10317;Sudeste;Móveis;Estante;1;566,08;5;537,78;83,36
+27/07/2025;PED-10318;Sul;Tecnologia;Notebook;2;4327,76;0;8655,52;1038,66
+18/02/2026;PED-10319;Nordeste;Tecnologia;Headset;3;323,51;0;970,53;116,46
+18/03/2026;PED-10320;Centro-Oeste;Tecnologia;Notebook;1;4503,88;15;3828,30;172,27
+24/03/2026;PED-10321;Nordeste;Móveis;Mesa de escritório;1;1229,74;15;1045,28;109,75
+04/03/2026;PED-10322;Sul;Papelaria;Papel A4 (resma);6;33,43;5;190,55;60,02
+16/08/2025;PED-10323;Sul;Tecnologia;Headset;2;307,78;10;554,00;38,78
+18/03/2026;PED-10324;Sudeste;Tecnologia;Monitor 27;3;1596,30;0;4788,90;574,67
+12/01/2026;PED-10325;Norte;Tecnologia;Monitor 27;2;1626,54;5;3090,43;293,59
+12/01/2026;PED-10326;;Móveis;Estante;4;545,32;0;2181,28;392,63
+07/02/2026;PED-10327;Sudeste;Móveis;Estante;3;539,47;15;1375,65;144,44
+08/12/2025;PED-10328;Sul;Tecnologia;Notebook;2;4376,12;0;8752,24;1050,27
+18/10/2025;PED-10329;Sudeste;Papelaria;Caneta (caixa);5;42,81;5;203,35;64,06
+27/02/2025;PED-10330;Sudeste;Tecnologia;Monitor 27;3;1641,42;0;4924,26;590,91
+10/10/2025;PED-10331;Sudeste;Papelaria;Papel A4 (resma);2;30,55;5;58,05;18,29
+06/03/2026;PED-10332;Sudeste;Móveis;Estante;3;538,09;5;1533,56;237,70
+01/11/2025;PED-10333;Sudeste;Papelaria;Papel A4 (resma);2;32,46;15;55,18;14,62
+25/02/2026;PED-10334;Sudeste;Papelaria;Caneta (caixa);12;42,87;5;488,72;153,95
+24/07/2025;PED-10335;Sul;Móveis;Estante;2;537,72;15;914,12;95,98
+02/03/2026;PED-10336;Sul;Tecnologia;Monitor 27;3;1620,33;0;4860,99;583,32
+21/05/2026;PED-10337;Sudeste;Papelaria;Papel A4 (resma);1;30,74;15;26,13;6,92
+24/06/2026;PED-10338;Norte;Tecnologia;Notebook;4;4266,88;15;14507,39;652,83
+25/07/2025;PED-10339;Sudeste;Papelaria;Caderno;4;27,06;5;102,83;32,39
+18/09/2025;PED-10340;Sul;Papelaria;Organizador;4;75,65;0;302,60;102,88
+30/12/2025;PED-10341;Sudeste;Papelaria;Organizador;2;75,20;10;135,36;39,25
+08/05/2026;PED-10342;Nordeste;Móveis;Cadeira ergonômica;2;925,96;0;1851,92;333,35
+07/01/2025;PED-10343;Sul;Papelaria;Papel A4 (resma);8;30,67;0;245,36;83,42
+02/10/2025;PED-10344;Norte;Tecnologia;Monitor 27;1;1701,34;0;1701,34;204,16
+12/08/2025;PED-10345;Norte;Papelaria;Organizador;8;75,16;0;601,28;204,44
+18/08/2025;PED-10346;Centro-Oeste;Papelaria;Caderno;4;28,50;5;108,30;34,11
+27/04/2025;PED-10347;Sudeste;Papelaria;Organizador;4;74,48;5;283,02;89,15
+15/06/2025;PED-10348;Sul;Papelaria;Caneta (caixa);2;43,75;0;87,50;29,75
+22/05/2025;PED-10349;Sudeste;Papelaria;Organizador;8;71,98;10;518,26;150,30
+27/02/2026;PED-10350;Centro-Oeste;Papelaria;Caderno;11;26,81;5;280,16;88,25
+08/11/2025;PED-10351;Sul;Tecnologia;Notebook;1;4282,79;15;3640,37;163,82
+12/05/2025;PED-10352;Nordeste;Papelaria;Organizador;3;73,06;10;197,26;57,21
+20/06/2025;PED-10353;Nordeste;Tecnologia;Notebook;2;4282,67;0;8565,34;1027,84
+30/09/2025;PED-10354;Sul;Papelaria;Caneta (caixa);12;46,67;0;560,04;190,41
+16/04/2026;PED-10355;Nordeste;Papelaria;Caderno;2;27,27;10;49,09;14,24
+02/06/2026;PED-10356;Nordeste;Papelaria;Caderno;6;26,88;10;145,15;42,09
+27/12/2025;PED-10357;Sudeste;Móveis;Estante;3;542,82;5;1547,04;239,79
+20/06/2026;PED-10358;Sul;Tecnologia;Notebook;1;4429,30;0;4429,30;531,52
+26/05/2026;PED-10359;Centro-Oeste;Papelaria;Organizador;10;76,78;10;691,02;200,40
+11/03/2026;PED-10360;Sudeste;Tecnologia;Headset;3;325,33;5;927,19;88,08
+30/04/2026;PED-10361;Sudeste;Papelaria;Caderno;10;28,89;15;245,56;65,07
+17/04/2026;PED-10362;Sudeste;Papelaria;Organizador;10;74,13;0;741,30;252,04
+08/06/2025;PED-10363;Sudeste;Papelaria;Caderno;6;28,64;0;171,84;58,43
+11/09/2025;PED-10364;Sudeste;Tecnologia;Notebook;4;4228,53;0;16914,12;2029,69
+01/05/2026;PED-10365;Nordeste;Papelaria;Caneta (caixa);3;43,98;0;131,94;44,86
+21/06/2026;PED-10366;Norte;Tecnologia;Monitor 27;1;1718,48;0;1718,48;206,22
+17/03/2026;PED-10367;Sudeste;Papelaria;Caderno;5;28,82;0;144,10;48,99
+29/05/2026;PED-10368;Norte;Papelaria;Papel A4 (resma);6;32,77;10;176,96;51,32
+25/06/2025;PED-10369;Sudeste;Papelaria;Organizador;12;72,80;0;873,60;297,02
+20/03/2026;PED-10370;;Tecnologia;Monitor 27;3;1592,38;0;4777,14;573,26
+29/04/2026;PED-10371;Sudeste;Tecnologia;Headset;3;323,31;10;872,94;61,11
+26/07/2025;PED-10372;Sudeste;Tecnologia;Teclado mecânico;2;423,50;0;847,00;101,64
+28/07/2025;PED-10373;Sudeste;Tecnologia;Headset;4;316,86;0;1267,44;152,09
+05/08/2025;PED-10374;Sul;Móveis;Mesa de escritório;2;1255,68;0;2511,36;452,04
+09/06/2025;PED-10375;Centro-Oeste;Tecnologia;Monitor 27;3;1710,07;15;4360,68;196,23
+23/06/2025;PED-10376;Sul;Móveis;Cadeira ergonômica;1;852,04;10;766,84;99,69
+20/04/2025;PED-10377;Sul;Móveis;Estante;1;567,83;0;567,83;102,21
+09/08/2025;PED-10378;Sudeste;Papelaria;Organizador;11;76,22;0;838,42;285,06
+24/09/2025;PED-10379;Sul;Móveis;Estante;4;587,32;5;2231,82;345,93
+19/10/2025;PED-10380;Sul;Móveis;Mesa de escritório;3;1184,95;10;3199,37;415,92
+13/04/2026;PED-10381;Sudeste;Móveis;Cadeira ergonômica;2;892,62;0;1785,24;321,34
+28/08/2025;PED-10382;Nordeste;Tecnologia;Monitor 27;3;1605,45;10;4334,72;303,43
+16/02/2026;PED-10383;Nordeste;Papelaria;Papel A4 (resma);9;33,53;5;286,68;90,30
+28/08/2025;PED-10384;Sudeste;Tecnologia;Teclado mecânico;1;422,44;0;422,44;50,69
+17/03/2026;PED-10385;Sudeste;Tecnologia;Monitor 27;1;1722,10;10;1549,89;108,49
+27/02/2025;PED-10386;Sudeste;Tecnologia;Monitor 27;3;1689,20;0;5067,60;608,11
+22/04/2026;PED-10387;Sudeste;Papelaria;Caderno;12;27,28;5;310,99;97,96
+17/05/2026;PED-10388;Sul;Papelaria;Organizador;6;76,14;0;456,84;155,33
+26/02/2026;PED-10389;Centro-Oeste;Móveis;Estante;3;535,36;10;1445,47;187,91
+15/05/2026;PED-10390;Sudeste;Tecnologia;Monitor 27;1;1610,78;5;1530,24;145,37
+24/08/2025;PED-10391;Sul;Tecnologia;Headset;3;321,76;5;917,02;87,12
+11/12/2025;PED-10392;Norte;Móveis;Mesa de escritório;2;1280,03;0;2560,06;460,81
+07/01/2025;PED-10393;Sudeste;Papelaria;Caneta (caixa);11;45,50;5;475,47;149,77
+20/02/2025;PED-10394;Sudeste;Papelaria;Papel A4 (resma);8;30,98;0;247,84;84,27
+24/07/2025;PED-10395;Sudeste;Móveis;Cadeira ergonômica;1;857,37;0;857,37;154,33
+27/02/2026;PED-10396;Sul;Móveis;Cadeira ergonômica;4;853,53;0;3414,12;614,54
+25/01/2026;PED-10397;Norte;Tecnologia;Teclado mecânico;1;423,58;0;423,58;50,83
+06/02/2026;PED-10398;;Móveis;Estante;4;571,11;15;1941,77;203,89
+21/06/2026;PED-10399;Sudeste;Tecnologia;Notebook;4;4502,35;10;16208,46;1134,59
+17/05/2025;PED-10400;Sul;Papelaria;Caneta (caixa);9;45,00;0;405,00;137,70
+15/04/2026;PED-10401;Sudeste;Papelaria;Caderno;4;28,99;0;115,96;39,43
+11/07/2025;PED-10402;Sudeste;Móveis;Mesa de escritório;1;1202,36;0;1202,36;216,42
+04/12/2025;PED-10403;Sudeste;Tecnologia;Notebook;1;4365,84;10;3929,26;275,05
+11/08/2025;PED-10404;Sudeste;Tecnologia;Teclado mecânico;3;421,68;5;1201,79;114,17
+10/09/2025;PED-10405;Nordeste;Tecnologia;Headset;1;301,91;10;271,72;19,02
+30/06/2025;PED-10406;Norte;Papelaria;Organizador;4;75,21;0;300,84;102,29
+21/03/2026;PED-10407;Sudeste;Papelaria;Caderno;9;27,51;15;210,45;55,77
+27/01/2026;PED-10408;Sul;Tecnologia;Notebook;4;4304,36;10;15495,70;1084,70
+06/09/2025;PED-10409;Sudeste;Papelaria;Organizador;2;73,21;10;131,78;38,22
+23/01/2026;PED-10410;Sul;Papelaria;Caderno;9;28,46;10;230,53;66,85
+05/07/2025;PED-10411;Sul;Papelaria;Papel A4 (resma);8;32,23;0;257,84;87,67
+09/03/2026;PED-10412;Sul;Tecnologia;Monitor 27;3;1606,88;0;4820,64;578,48
+24/01/2026;PED-10413;Centro-Oeste;Móveis;Estante;1;550,03;0;550,03;99,01
+05/04/2026;PED-10414;Nordeste;Móveis;Cadeira ergonômica;4;854,65;0;3418,60;615,35
+18/11/2025;PED-10415;Sudeste;Tecnologia;Notebook;3;4513,69;15;11509,91;517,95
+11/01/2026;PED-10416;Nordeste;Papelaria;Caneta (caixa);3;42,78;0;128,34;43,64
+17/11/2025;PED-10417;Sul;Móveis;Mesa de escritório;4;1209,36;10;4353,70;565,98
+11/12/2025;PED-10418;Sudeste;Móveis;Cadeira ergonômica;3;927,11;0;2781,33;500,64
+13/04/2026;PED-10419;Sul;Móveis;Estante;1;543,29;5;516,13;80,00
+20/07/2025;PED-10420;Nordeste;Papelaria;Caderno;7;27,63;15;164,40;43,57
+11/06/2026;PED-10421;Sudeste;Tecnologia;Teclado mecânico;4;434,69;0;1738,76;208,65
+24/05/2025;PED-10422;Sudeste;Papelaria;Papel A4 (resma);4;31,45;0;125,80;42,77
+10/10/2025;PED-10423;Sul;Tecnologia;Headset;1;297,84;10;268,06;18,76
+19/10/2025;PED-10424;Norte;Papelaria;Organizador;3;76,89;5;219,14;69,03
+19/04/2025;PED-10425;Nordeste;Papelaria;Caderno;12;27,16;10;293,33;85,07
+01/02/2026;PED-10426;Nordeste;Papelaria;Organizador;2;70,97;0;141,94;48,26
+20/01/2025;PED-10427;Sul;Tecnologia;Monitor 27;1;1703,46;0;1703,46;204,42
+29/10/2025;PED-10428;Nordeste;Móveis;Estante;2;587,89;0;1175,78;211,64
+26/04/2025;PED-10429;Sudeste;Tecnologia;Notebook;3;4308,60;0;12925,80;1551,10
+30/06/2025;PED-10430;Sul;Papelaria;Organizador;7;75,34;0;527,38;179,31
+27/04/2026;PED-10431;Sudeste;Papelaria;Papel A4 (resma);3;30,57;10;82,54;23,94
+26/05/2026;PED-10432;Sudeste;Papelaria;Caneta (caixa);6;43,65;15;222,61;58,99
+20/02/2025;PED-10433;Sudeste;Tecnologia;Notebook;3;4100,19;0;12300,57;1476,07
+21/07/2025;PED-10434;Sudeste;Papelaria;Organizador;12;73,59;0;883,08;300,25
+04/10/2025;PED-10435;Sudeste;Papelaria;Caderno;2;28,88;5;54,87;17,28
+22/05/2026;PED-10436;Sul;Papelaria;Caneta (caixa);11;45,99;15;430,01;113,95
+05/06/2025;PED-10437;Nordeste;Papelaria;Caneta (caixa);12;43,68;0;524,16;178,21
+30/05/2025;PED-10438;Sudeste;Móveis;Cadeira ergonômica;3;908,35;5;2588,80;401,26
+02/05/2025;PED-10439;Sudeste;Móveis;Estante;2;578,82;0;1157,64;208,38
+01/05/2026;PED-10440;Sudeste;Papelaria;Caneta (caixa);5;44,21;0;221,05;75,16
+28/03/2026;PED-10441;Norte;Papelaria;Organizador;6;73,11;15;372,86;98,81
+20/01/2026;PED-10442;Sul;Papelaria;Caneta (caixa);12;43,58;0;522,96;177,81
+06/04/2025;PED-10443;Nordeste;Papelaria;Caderno;4;29,39;10;105,80;30,68
+21/07/2025;PED-10444;Centro-Oeste;Tecnologia;Headset;1;300,72;0;300,72;36,09
+24/12/2025;PED-10445;Sudeste;Tecnologia;Notebook;4;4201,60;0;16806,40;2016,77
+26/07/2025;PED-10446;Norte;Papelaria;Caderno;6;27,14;0;162,84;55,37
+19/02/2025;PED-10447;Sul;Tecnologia;Headset;3;317,51;0;952,53;114,30
+12/04/2026;PED-10448;Sudeste;Papelaria;Organizador;9;71,14;0;640,26;217,69
+18/10/2025;PED-10449;Sul;Móveis;Estante;4;568,22;0;2272,88;409,12
+14/04/2026;PED-10450;Nordeste;Móveis;Estante;2;552,13;15;938,62;98,56
+12/08/2025;PED-10451;Sudeste;Papelaria;Organizador;5;71,00;0;355,00;120,70
+05/11/2025;PED-10452;Sudeste;Tecnologia;Notebook;2;4155,53;10;7479,95;523,60
+01/07/2025;PED-10453;Sudeste;Papelaria;Papel A4 (resma);4;33,56;0;134,24;45,64
+24/11/2025;PED-10454;Sudeste;Móveis;Cadeira ergonômica;1;888,97;15;755,62;79,34
+05/02/2026;PED-10455;Sudeste;Móveis;Cadeira ergonômica;3;934,34;5;2662,87;412,74
+16/11/2025;PED-10456;Sudeste;Tecnologia;Notebook;2;4185,58;10;7534,04;527,38
+13/11/2025;PED-10457;Sudeste;Papelaria;Caneta (caixa);6;47,17;0;283,02;96,23
+16/03/2026;PED-10458;;Móveis;Mesa de escritório;4;1251,39;0;5005,56;901,00
+30/05/2026;PED-10459;Sudeste;Tecnologia;Headset;2;299,09;10;538,36;37,69
+30/04/2025;PED-10460;Sudeste;Tecnologia;Monitor 27;2;1680,70;15;2857,19;128,57
+23/06/2026;PED-10461;Sudeste;Papelaria;Organizador;9;76,07;0;684,63;232,77
+12/01/2026;PED-10462;Sudeste;Móveis;Estante;3;576,05;0;1728,15;311,07
+12/06/2026;PED-10463;Nordeste;Papelaria;Organizador;12;73,97;0;887,64;301,80
+28/05/2026;PED-10464;Centro-Oeste;Papelaria;Organizador;11;74,67;5;780,30;245,79
+13/01/2026;PED-10465;Nordeste;Papelaria;Papel A4 (resma);10;32,10;15;272,85;72,31
+11/06/2026;PED-10466;Nordeste;Papelaria;Papel A4 (resma);4;31,17;10;112,21;32,54
+20/06/2025;PED-10467;Sudeste;Tecnologia;Notebook;4;4426,27;15;15049,32;677,22
+18/08/2025;PED-10468;Sudeste;Tecnologia;Notebook;3;4370,21;5;12455,10;1183,23
+08/01/2025;PED-10469;Norte;Tecnologia;Notebook;4;4265,02;10;15354,07;1074,78
+26/04/2025;PED-10470;Sudeste;Tecnologia;Notebook;4;4351,29;0;17405,16;2088,62
+21/06/2026;PED-10471;Sudeste;Móveis;Mesa de escritório;2;1192,97;15;2028,05;212,95
+04/09/2025;PED-10472;Sudeste;Papelaria;Organizador;3;72,98;0;218,94;74,44
+04/04/2026;PED-10473;Sudeste;Papelaria;Organizador;6;77,37;10;417,80;121,16
+28/12/2025;PED-10474;Sudeste;Papelaria;Caneta (caixa);1;42,75;0;42,75;14,54
+25/06/2025;PED-10475;Nordeste;Papelaria;Papel A4 (resma);11;30,72;10;304,13;88,20
+07/03/2026;PED-10476;Centro-Oeste;Papelaria;Caneta (caixa);5;45,75;0;228,75;77,78
+12/08/2025;PED-10477;Sudeste;Tecnologia;Teclado mecânico;4;438,39;15;1490,53;67,07
+20/01/2026;PED-10478;Sudeste;Tecnologia;Notebook;1;4324,69;5;4108,46;390,30
+13/11/2025;PED-10479;Nordeste;Móveis;Estante;1;585,10;5;555,85;86,16
+04/06/2026;PED-10480;Sudeste;Papelaria;Caneta (caixa);10;45,04;5;427,88;134,78
+20/12/2025;PED-10481;Sudeste;Papelaria;Caneta (caixa);9;42,87;10;347,25;100,70
+18/01/2026;PED-10482;Sul;Papelaria;Organizador;12;72,97;0;875,64;297,72
+12/04/2026;PED-10483;Nordeste;Tecnologia;Notebook;3;4469,30;0;13407,90;1608,95
+02/05/2026;PED-10484;Sul;Móveis;Estante;3;582,82;10;1573,61;204,57
+08/09/2025;PED-10485;Sudeste;Papelaria;Caneta (caixa);8;43,64;0;349,12;118,70
+19/09/2025;PED-10486;Sudeste;Papelaria;Papel A4 (resma);7;32,94;5;219,05;69,00
+01/06/2025;PED-10487;Sul;Papelaria;Organizador;7;75,01;0;525,07;178,52
+14/07/2025;PED-10488;Nordeste;Tecnologia;Headset;3;306,64;15;781,93;35,19
+21/11/2025;PED-10489;Sudeste;Tecnologia;Notebook;1;4102,77;15;3487,35;156,93
+24/08/2025;PED-10490;Norte;Papelaria;Papel A4 (resma);2;33,20;0;66,40;22,58
+31/01/2026;PED-10491;Norte;Tecnologia;Notebook;2;4362,25;15;7415,82;333,71
+07/02/2026;PED-10492;Centro-Oeste;Papelaria;Organizador;12;76,51;5;872,21;274,75
+31/03/2026;PED-10493;Nordeste;Tecnologia;Monitor 27;2;1655,25;10;2979,45;208,56
+24/05/2026;PED-10494;Sudeste;Tecnologia;Monitor 27;1;1720,05;0;1720,05;206,41
+21/04/2026;PED-10495;Sudeste;Papelaria;Organizador;10;75,69;15;643,37;170,49
+14/04/2026;PED-10496;Centro-Oeste;Móveis;Estante;2;560,03;0;1120,06;201,61
+02/03/2026;PED-10497;Centro-Oeste;Papelaria;Organizador;3;75,09;15;191,48;50,74
+10/05/2026;PED-10498;Sul;Papelaria;Papel A4 (resma);4;31,39;0;125,56;42,69
+14/06/2026;PED-10499;Sudeste;Papelaria;Papel A4 (resma);9;30,63;0;275,67;93,73
+16/10/2025;PED-10500;Sudeste;Papelaria;Organizador;1;77,53;10;69,78;20,24
+01/04/2026;PED-10501;Sudeste;Móveis;Mesa de escritório;2;1214,47;0;2428,94;437,21
+22/11/2025;PED-10502;Nordeste;Móveis;Estante;2;547,78;10;986,00;128,18
+03/02/2025;PED-10503;Nordeste;Papelaria;Caderno;5;27,79;0;138,95;47,24
+11/07/2025;PED-10504;Sudeste;Móveis;Cadeira ergonômica;4;865,64;0;3462,56;623,26
+08/06/2026;PED-10505;Sudeste;Tecnologia;Teclado mecânico;4;423,18;5;1608,08;152,77
+02/02/2026;PED-10506;Sudeste;Papelaria;Organizador;10;71,71;5;681,24;214,59
+10/03/2026;PED-10507;Sudeste;Móveis;Estante;2;576,25;15;979,62;102,86
+06/07/2025;PED-10508;Nordeste;Papelaria;Papel A4 (resma);1;33,34;15;28,34;7,51
+20/01/2025;PED-10509;Sudeste;Tecnologia;Headset;3;311,79;15;795,06;35,78
+10/01/2026;PED-10510;Sudeste;Papelaria;Papel A4 (resma);12;30,96;0;371,52;126,32
+02/02/2025;PED-10511;Sudeste;Papelaria;Caderno;3;27,62;5;78,72;24,80
+15/03/2025;PED-10512;Sul;Tecnologia;Teclado mecânico;2;434,70;10;782,46;54,77
+11/11/2025;PED-10513;Nordeste;Móveis;Mesa de escritório;2;1266,07;10;2278,93;296,26
+25/02/2026;PED-10514;Sudeste;Tecnologia;Headset;1;297,95;15;253,26;11,40
+06/09/2025;PED-10515;Sul;Móveis;Cadeira ergonômica;1;863,65;10;777,28;101,05
+07/03/2025;PED-10516;Sul;Tecnologia;Headset;2;294,73;0;589,46;70,74
+08/09/2025;PED-10517;Centro-Oeste;Móveis;Estante;2;556,64;10;1001,95;130,25
+12/01/2026;PED-10518;Nordeste;Papelaria;Organizador;10;75,66;0;756,60;257,24
+11/05/2025;PED-10519;Nordeste;Papelaria;Caneta (caixa);8;45,86;5;348,54;109,79
+08/04/2025;PED-10520;;Tecnologia;Headset;2;319,30;0;638,60;76,63
+09/12/2025;PED-10521;Sul;Papelaria;Caneta (caixa);12;45,67;0;548,04;186,33
+14/06/2026;PED-10522;Sul;Papelaria;Caderno;7;27,27;0;190,89;64,90
+14/02/2025;PED-10523;Sudeste;Papelaria;Organizador;3;73,76;5;210,22;66,22
+30/03/2025;PED-10524;Sudeste;Papelaria;Caderno;9;27,06;10;219,19;63,57
+12/11/2025;PED-10525;Centro-Oeste;Papelaria;Organizador;1;70,83;0;70,83;24,08
+07/04/2026;PED-10526;;Tecnologia;Notebook;3;4281,55;15;10917,95;491,31
+03/03/2026;PED-10527;Nordeste;Móveis;Estante;4;543,69;15;1848,55;194,10
+03/06/2025;PED-10528;Sul;Tecnologia;Notebook;1;4319,83;0;4319,83;518,38
+19/03/2025;PED-10529;Sudeste;Móveis;Cadeira ergonômica;3;872,44;0;2617,32;471,12
+28/12/2025;PED-10530;Sudeste;Papelaria;Caneta (caixa);2;42,95;15;73,02;19,35
+25/12/2025;PED-10531;Norte;Tecnologia;Headset;2;322,91;15;548,95;24,70
+13/03/2025;PED-10532;Nordeste;Móveis;Cadeira ergonômica;1;905,14;0;905,14;162,93
+03/10/2025;PED-10533;Sul;Papelaria;Caneta (caixa);5;44,74;15;190,15;50,39
+23/03/2026;PED-10534;Sudeste;Papelaria;Caderno;2;27,05;0;54,10;18,39
+20/01/2026;PED-10535;Sudeste;Papelaria;Papel A4 (resma);4;30,44;10;109,58;31,78
+17/06/2025;PED-10536;Sudeste;Papelaria;Papel A4 (resma);4;33,25;0;133,00;45,22
+30/03/2025;PED-10537;Sudeste;Papelaria;Papel A4 (resma);6;31,57;10;170,48;49,44
+17/10/2025;PED-10538;Sul;Móveis;Cadeira ergonômica;2;928,98;5;1765,06;273,58
+16/11/2025;PED-10539;Sul;Papelaria;Caderno;4;27,40;0;109,60;37,26
+03/10/2025;PED-10540;Sul;Móveis;Cadeira ergonômica;2;906,97;15;1541,85;161,89
+12/09/2025;PED-10541;Sudeste;Tecnologia;Notebook;2;4360,69;10;7849,24;549,45
+15/01/2026;PED-10542;Sul;Papelaria;Caderno;12;27,70;0;332,40;113,02
+04/03/2025;PED-10543;Sudeste;Móveis;Mesa de escritório;1;1267,58;15;1077,44;113,13
+05/02/2026;PED-10544;Sudeste;Tecnologia;Headset;1;302,40;5;287,28;27,29
+06/02/2026;PED-10545;Centro-Oeste;Tecnologia;Notebook;4;4232,21;0;16928,84;2031,46
+10/04/2026;PED-10546;Nordeste;Móveis;Cadeira ergonômica;3;870,21;0;2610,63;469,91
+08/03/2025;PED-10547;Nordeste;Móveis;Estante;3;569,03;0;1707,09;307,28
+28/10/2025;PED-10548;Sudeste;Papelaria;Caderno;11;26,85;10;265,82;77,09
+02/03/2025;PED-10549;Norte;Móveis;Cadeira ergonômica;3;877,86;15;2238,54;235,05
+01/09/2025;PED-10550;Sudeste;Papelaria;Papel A4 (resma);9;32,52;0;292,68;99,51
+09/05/2025;PED-10551;Sudeste;Papelaria;Caderno;4;29,08;5;110,50;34,81
+22/06/2025;PED-10552;Centro-Oeste;Papelaria;Papel A4 (resma);1;30,72;5;29,18;9,19
+19/06/2025;PED-10553;Sul;Móveis;Mesa de escritório;1;1235,03;15;1049,78;110,23
+19/09/2025;PED-10554;Centro-Oeste;Tecnologia;Monitor 27;4;1640,14;0;6560,56;787,27
+07/07/2025;PED-10555;Norte;Tecnologia;Monitor 27;1;1579,30;0;1579,30;189,52
+08/06/2025;PED-10556;Sudeste;Papelaria;Organizador;7;74,18;0;519,26;176,55
+12/11/2025;PED-10557;Sudeste;Tecnologia;Notebook;3;4286,45;5;12216,38;1160,56
+17/04/2025;PED-10558;Sudeste;Papelaria;Papel A4 (resma);5;32,52;0;162,60;55,28
+12/02/2026;PED-10559;Sudeste;Tecnologia;Teclado mecânico;1;425,36;10;382,82;26,80
+15/01/2026;PED-10560;Sul;Papelaria;Caderno;4;28,76;15;97,78;25,91
+19/01/2026;PED-10561;Nordeste;Móveis;Mesa de escritório;3;1259,40;15;3211,47;337,20
+14/06/2025;PED-10562;Sudeste;Papelaria;Caderno;1;27,40;0;27,40;9,32
+28/07/2025;PED-10563;;Tecnologia;Monitor 27;4;1571,63;0;6286,52;754,38
+02/06/2026;PED-10564;Sudeste;Móveis;Mesa de escritório;4;1261,40;0;5045,60;908,21
+08/06/2025;PED-10565;Sudeste;Papelaria;Caneta (caixa);8;43,97;0;351,76;119,60
+16/05/2025;PED-10566;Sul;Tecnologia;Notebook;2;4187,53;0;8375,06;1005,01
+03/04/2026;PED-10567;Sul;Papelaria;Organizador;12;73,16;0;877,92;298,49
+10/04/2025;PED-10568;Centro-Oeste;Papelaria;Caneta (caixa);9;43,36;0;390,24;132,68
+24/02/2025;PED-10569;Sudeste;Móveis;Cadeira ergonômica;4;915,81;0;3663,24;659,38
+24/01/2026;PED-10570;Norte;Papelaria;Papel A4 (resma);12;31,70;0;380,40;129,34
+06/04/2026;PED-10571;Sudeste;Papelaria;Papel A4 (resma);3;33,19;5;94,59;29,80
+05/09/2025;PED-10572;Sudeste;Tecnologia;Notebook;4;4367,99;10;15724,76;1100,73
+01/09/2025;PED-10573;Sudeste;Tecnologia;Monitor 27;3;1661,60;0;4984,80;598,18
+06/06/2026;PED-10574;Sudeste;Papelaria;Organizador;9;72,21;0;649,89;220,96
+24/02/2025;PED-10575;Nordeste;Papelaria;Caneta (caixa);1;44,75;0;44,75;15,22
+15/02/2026;PED-10576;Sul;Papelaria;Caneta (caixa);6;46,29;0;277,74;94,43
+19/03/2025;PED-10577;Sudeste;Papelaria;Organizador;3;76,96;0;230,88;78,50
+14/02/2026;PED-10578;Nordeste;Tecnologia;Headset;2;325,43;15;553,23;24,90
+07/07/2025;PED-10579;Centro-Oeste;Móveis;Cadeira ergonômica;4;903,03;5;3431,51;531,88
+30/05/2026;PED-10580;Sudeste;Papelaria;Papel A4 (resma);7;31,41;5;208,88;65,80
+30/01/2026;PED-10581;Sudeste;Papelaria;Organizador;11;75,97;10;752,10;218,11
+11/01/2026;PED-10582;Sudeste;Papelaria;Caneta (caixa);5;45,67;0;228,35;77,64
+26/12/2025;PED-10583;Sudeste;Papelaria;Caderno;1;28,27;5;26,86;8,46
+10/07/2025;PED-10584;Centro-Oeste;Móveis;Cadeira ergonômica;1;907,43;0;907,43;163,34
+14/05/2025;PED-10585;Sudeste;Papelaria;Caneta (caixa);2;43,12;0;86,24;29,32
+28/04/2025;PED-10586;Sudeste;Tecnologia;Teclado mecânico;4;430,40;0;1721,60;206,59
+24/05/2026;PED-10587;Sudeste;Tecnologia;Teclado mecânico;1;428,26;0;428,26;51,39
+28/04/2026;PED-10588;Sudeste;Tecnologia;Headset;1;317,79;15;270,12;12,16
+23/07/2025;PED-10589;Nordeste;Móveis;Mesa de escritório;4;1189,68;10;4282,85;556,77
+25/03/2026;PED-10590;Nordeste;Tecnologia;Headset;2;313,80;15;533,46;24,01
+05/10/2025;PED-10591;Sudeste;Móveis;Estante;4;545,49;0;2181,96;392,75
+17/11/2025;PED-10592;Sudeste;Tecnologia;Notebook;1;4180,02;0;4180,02;501,60
+19/02/2026;PED-10593;Centro-Oeste;Tecnologia;Monitor 27;2;1730,23;15;2941,39;132,36
+17/04/2025;PED-10594;Nordeste;Móveis;Mesa de escritório;3;1227,17;10;3313,36;430,74
+23/02/2025;PED-10595;Sudeste;Papelaria;Caderno;6;28,04;0;168,24;57,20
+08/01/2026;PED-10596;Sudeste;Móveis;Cadeira ergonômica;1;915,37;15;778,06;81,70
+28/08/2025;PED-10597;Nordeste;Papelaria;Papel A4 (resma);2;32,51;10;58,52;16,97
+29/10/2025;PED-10598;Sudeste;Tecnologia;Monitor 27;4;1722,28;5;6544,66;621,74
+02/09/2025;PED-10599;Sul;Tecnologia;Teclado mecânico;1;431,30;0;431,30;51,76
+14/07/2025;PED-10600;Sudeste;Móveis;Estante;4;570,31;0;2281,24;410,62
+05/03/2025;PED-10601;Sudeste;Papelaria;Papel A4 (resma);2;30,86;15;52,46;13,90
+09/06/2026;PED-10602;Centro-Oeste;Móveis;Mesa de escritório;2;1243,72;15;2114,32;222,00
+08/05/2025;PED-10603;Sudeste;Tecnologia;Headset;2;306,49;5;582,33;55,32
+28/08/2025;PED-10604;Norte;Papelaria;Organizador;2;70,98;15;120,67;31,98
+20/02/2026;PED-10605;Norte;Tecnologia;Monitor 27;3;1692,70;5;4824,19;458,30
+26/02/2026;PED-10606;Centro-Oeste;Móveis;Cadeira ergonômica;4;855,02;10;3078,07;400,15
+26/06/2025;PED-10607;Nordeste;Tecnologia;Headset;2;324,76;10;584,57;40,92
+13/05/2025;PED-10608;Nordeste;Papelaria;Papel A4 (resma);11;31,74;0;349,14;118,71
+13/12/2025;PED-10609;Sul;Móveis;Mesa de escritório;1;1296,05;0;1296,05;233,29
+04/08/2025;PED-10610;Sudeste;Papelaria;Papel A4 (resma);10;31,53;5;299,54;94,36
+31/05/2026;PED-10611;Sudeste;Móveis;Estante;2;577,75;15;982,17;103,13
+20/06/2026;PED-10612;Nordeste;Papelaria;Caneta (caixa);5;45,02;0;225,10;76,53
+15/04/2026;PED-10613;Nordeste;Móveis;Estante;1;551,34;0;551,34;99,24
+02/05/2026;PED-10614;Centro-Oeste;Móveis;Estante;1;576,44;10;518,80;67,44
+01/06/2026;PED-10615;Nordeste;Tecnologia;Headset;2;317,11;0;634,22;76,11
+27/03/2025;PED-10616;Centro-Oeste;Tecnologia;Notebook;1;4182,65;0;4182,65;501,92
+06/11/2025;PED-10617;Sul;Móveis;Mesa de escritório;3;1277,50;5;3640,88;564,34
+10/01/2026;PED-10618;Sudeste;Papelaria;Organizador;6;75,73;0;454,38;154,49
+23/08/2025;PED-10619;Sul;Papelaria;Caderno;7;26,63;15;158,45;41,99
+04/06/2025;PED-10620;Nordeste;Tecnologia;Notebook;1;4283,46;10;3855,11;269,86
+19/02/2026;PED-10621;Sudeste;Tecnologia;Notebook;3;4437,78;15;11316,34;509,24
+12/06/2025;PED-10622;Sudeste;Papelaria;Caderno;12;27,81;5;317,03;99,86
+11/03/2025;PED-10623;Sudeste;Tecnologia;Teclado mecânico;3;420,65;0;1261,95;151,43
+06/03/2026;PED-10624;Sul;Móveis;Cadeira ergonômica;4;934,50;10;3364,20;437,35
+08/05/2025;PED-10625;Sul;Móveis;Estante;1;580,63;0;580,63;104,51
+23/02/2025;PED-10626;Sul;Tecnologia;Monitor 27;2;1659,89;0;3319,78;398,37
+07/10/2025;PED-10627;Sul;Móveis;Cadeira ergonômica;3;899,27;0;2697,81;485,61
+13/11/2025;PED-10628;Nordeste;Tecnologia;Notebook;3;4473,39;0;13420,17;1610,42
+20/06/2025;PED-10629;Sudeste;Tecnologia;Monitor 27;2;1716,68;0;3433,36;412,00
+20/02/2026;PED-10630;Nordeste;Móveis;Mesa de escritório;2;1211,79;5;2302,40;356,87
+21/02/2025;PED-10631;Centro-Oeste;Papelaria;Organizador;2;76,94;10;138,49;40,16
+24/04/2025;PED-10632;Norte;Tecnologia;Monitor 27;3;1634,86;15;4168,89;187,60
+29/05/2025;PED-10633;Sudeste;Móveis;Mesa de escritório;4;1215,60;0;4862,40;875,23
+10/10/2025;PED-10634;Sudeste;Móveis;Estante;3;542,28;5;1545,50;239,55
+14/03/2026;PED-10635;Norte;Papelaria;Organizador;8;74,14;5;563,46;177,49
+25/04/2025;PED-10636;Sudeste;Móveis;Cadeira ergonômica;4;931,56;5;3539,93;548,69
+26/02/2026;PED-10637;Sul;Tecnologia;Headset;4;321,29;10;1156,64;80,96
+12/02/2025;PED-10638;Sudeste;Papelaria;Organizador;11;75,57;15;706,58;187,24
+04/10/2025;PED-10639;Norte;Tecnologia;Notebook;2;4354,41;15;7402,50;333,11
+24/03/2026;PED-10640;Sudeste;Papelaria;Caneta (caixa);3;45,22;5;128,88;40,60
+18/07/2025;PED-10641;Sul;Móveis;Cadeira ergonômica;4;884,73;0;3538,92;637,01
+10/05/2026;PED-10642;Sul;Tecnologia;Teclado mecânico;4;403,88;0;1615,52;193,86
+30/12/2025;PED-10643;Sudeste;Papelaria;Papel A4 (resma);7;30,62;15;182,19;48,28
+12/07/2025;PED-10644;Sudeste;Tecnologia;Headset;4;295,17;0;1180,68;141,68
+27/02/2026;PED-10645;Sudeste;Móveis;Mesa de escritório;1;1232,14;0;1232,14;221,79
+20/02/2026;PED-10646;Sul;Papelaria;Caneta (caixa);2;46,23;0;92,46;31,44
+25/05/2025;PED-10647;Sudeste;Papelaria;Organizador;11;76,76;0;844,36;287,08
+14/06/2026;PED-10648;Sudeste;Móveis;Cadeira ergonômica;1;847,44;15;720,32;75,63
+10/05/2025;PED-10649;Sudeste;Tecnologia;Notebook;3;4374,17;0;13122,51;1574,70
+15/06/2026;PED-10650;Sudeste;Tecnologia;Headset;4;301,71;0;1206,84;144,82
+13/02/2026;PED-10651;Centro-Oeste;Móveis;Cadeira ergonômica;3;901,22;15;2298,11;241,30
+22/11/2025;PED-10652;;Papelaria;Caderno;9;28,81;10;233,36;67,67
+07/10/2025;PED-10653;Sudeste;Móveis;Estante;4;560,64;0;2242,56;403,66
+18/05/2026;PED-10654;Sul;Papelaria;Caneta (caixa);12;44,47;15;453,59;120,20
+07/11/2025;PED-10655;Centro-Oeste;Papelaria;Caderno;6;27,76;15;141,58;37,52
+07/09/2025;PED-10656;Norte;Papelaria;Papel A4 (resma);10;33,37;10;300,33;87,10
+10/05/2026;PED-10657;Nordeste;Móveis;Cadeira ergonômica;1;933,68;15;793,63;83,33
+15/01/2026;PED-10658;Sudeste;Papelaria;Papel A4 (resma);9;31,96;0;287,64;97,80
+20/06/2026;PED-10659;Sudeste;Tecnologia;Notebook;1;4331,53;0;4331,53;519,78
+01/10/2025;PED-10660;Sul;Papelaria;Caderno;3;26,89;0;80,67;27,43
+28/12/2025;PED-10661;Sudeste;Tecnologia;Teclado mecânico;4;426,25;0;1705,00;204,60
+13/04/2026;PED-10662;Nordeste;Tecnologia;Notebook;3;4421,29;0;13263,87;1591,66
+31/05/2026;PED-10663;Nordeste;Papelaria;Organizador;12;76,28;0;915,36;311,22
+26/04/2026;PED-10664;Norte;Tecnologia;Headset;1;317,72;0;317,72;38,13
+23/07/2025;PED-10665;Sudeste;Papelaria;Caneta (caixa);7;46,61;0;326,27;110,93
+05/02/2025;PED-10666;Sudeste;Tecnologia;Notebook;1;4177,63;10;3759,87;263,19
+19/02/2026;PED-10667;Centro-Oeste;Papelaria;Papel A4 (resma);10;30,99;0;309,90;105,37
+09/03/2026;PED-10668;Sudeste;Papelaria;Papel A4 (resma);3;33,30;0;99,90;33,97
+22/03/2026;PED-10669;Sudeste;Tecnologia;Notebook;3;4502,56;0;13507,68;1620,92
+23/11/2025;PED-10670;Sudeste;Papelaria;Organizador;7;77,06;0;539,42;183,40
+03/03/2026;PED-10671;Sul;Móveis;Mesa de escritório;2;1292,48;0;2584,96;465,29
+09/04/2025;PED-10672;Centro-Oeste;Tecnologia;Monitor 27;4;1644,98;0;6579,92;789,59
+26/03/2025;PED-10673;Sudeste;Tecnologia;Teclado mecânico;1;414,44;0;414,44;49,73
+23/04/2025;PED-10674;Sudeste;Papelaria;Papel A4 (resma);9;30,97;0;278,73;94,77
+17/10/2025;PED-10675;Sul;Papelaria;Organizador;10;76,06;15;646,51;171,33
+28/10/2025;PED-10676;Sul;Papelaria;Caneta (caixa);11;45,76;0;503,36;171,14
+24/05/2025;PED-10677;Nordeste;Tecnologia;Monitor 27;1;1636,88;0;1636,88;196,43
+02/06/2025;PED-10678;Nordeste;Tecnologia;Notebook;2;4372,70;15;7433,59;334,51
+28/03/2025;PED-10679;Nordeste;Móveis;Estante;1;546,93;5;519,58;80,53
+15/07/2025;PED-10680;Sul;Papelaria;Caderno;6;29,13;10;157,30;45,62
+18/05/2025;PED-10681;Centro-Oeste;Papelaria;Caneta (caixa);4;43,21;0;172,84;58,77
+03/05/2026;PED-10682;Nordeste;Tecnologia;Teclado mecânico;4;416,01;15;1414,43;63,65
+24/12/2025;PED-10683;Sudeste;Papelaria;Organizador;12;76,90;10;830,52;240,85
+29/08/2025;PED-10684;Norte;Papelaria;Caderno;7;28,35;15;168,68;44,70
+02/09/2025;PED-10685;Sudeste;Tecnologia;Monitor 27;3;1609,59;0;4828,77;579,45
+30/04/2025;PED-10686;Sudeste;Móveis;Cadeira ergonômica;1;895,38;5;850,61;131,84
+06/03/2026;PED-10687;Sudeste;Papelaria;Caneta (caixa);4;46,92;0;187,68;63,81
+08/04/2026;PED-10688;Centro-Oeste;Móveis;Cadeira ergonômica;4;883,71;5;3358,10;520,51
+12/06/2025;PED-10689;Sul;Papelaria;Caderno;9;27,27;0;245,43;83,45
+18/05/2025;PED-10690;Nordeste;Móveis;Cadeira ergonômica;1;875,65;0;875,65;157,62
+30/07/2025;PED-10691;Sudeste;Tecnologia;Headset;2;299,83;5;569,68;54,12
+16/05/2026;PED-10692;Centro-Oeste;Papelaria;Organizador;10;70,64;0;706,40;240,18
+27/02/2026;PED-10693;Sudeste;Papelaria;Caderno;1;27,54;0;27,54;9,36
+05/03/2026;PED-10694;Sudeste;Móveis;Mesa de escritório;2;1231,73;15;2093,94;219,86
+22/06/2025;PED-10695;Nordeste;Tecnologia;Monitor 27;1;1600,23;0;1600,23;192,03
+19/07/2025;PED-10696;Sudeste;Tecnologia;Monitor 27;3;1604,23;5;4572,06;434,35
+17/04/2026;PED-10697;Sudeste;Móveis;Cadeira ergonômica;2;933,66;15;1587,22;166,66
+08/11/2025;PED-10698;Sudeste;Tecnologia;Monitor 27;4;1660,35;5;6309,33;599,39
+27/05/2026;PED-10699;Sudeste;Papelaria;Organizador;2;73,88;0;147,76;50,24
+29/01/2025;PED-10700;Sudeste;Móveis;Estante;1;538,32;0;538,32;96,90
+11/06/2025;PED-10701;Sudeste;Papelaria;Papel A4 (resma);12;33,06;5;376,88;118,72
+13/07/2025;PED-10702;Sudeste;Papelaria;Organizador;3;70,98;15;181,00;47,97
+19/06/2025;PED-10703;Nordeste;Papelaria;Papel A4 (resma);2;32,98;0;65,96;22,43
+07/01/2025;PED-10704;Sudeste;Móveis;Mesa de escritório;3;1301,55;0;3904,65;702,84
+05/03/2026;PED-10705;Norte;Papelaria;Organizador;11;76,11;10;753,49;218,51
+01/08/2025;PED-10706;Sudeste;Móveis;Estante;3;551,87;10;1490,05;193,71
+12/06/2025;PED-10707;Sul;Tecnologia;Monitor 27;4;1638,41;10;5898,28;412,88
+22/11/2025;PED-10708;Nordeste;Tecnologia;Headset;4;302,22;10;1087,99;76,16
+28/11/2025;PED-10709;Nordeste;Tecnologia;Notebook;4;4222,89;15;14357,83;646,10
+14/10/2025;PED-10710;Sul;Tecnologia;Teclado mecânico;1;430,70;15;366,09;16,47
+09/04/2026;PED-10711;Nordeste;Papelaria;Organizador;11;72,19;0;794,09;269,99
+11/07/2025;PED-10712;Sudeste;Móveis;Mesa de escritório;4;1297,29;10;4670,24;607,13
+28/04/2026;PED-10713;Sudeste;Tecnologia;Monitor 27;4;1585,41;15;5390,39;242,57
+01/11/2025;PED-10714;Centro-Oeste;Tecnologia;Teclado mecânico;1;428,91;0;428,91;51,47
+28/04/2026;PED-10715;Sudeste;Tecnologia;Headset;2;324,70;0;649,40;77,93
+23/08/2025;PED-10716;Centro-Oeste;Móveis;Estante;3;534,06;0;1602,18;288,39
+01/10/2025;PED-10717;Sul;Móveis;Mesa de escritório;1;1289,95;5;1225,45;189,94
+22/06/2026;PED-10718;Sudeste;Papelaria;Caderno;3;27,66;0;82,98;28,21
+06/04/2025;PED-10719;Nordeste;Tecnologia;Monitor 27;2;1601,63;10;2882,93;201,81
+31/12/2025;PED-10720;Nordeste;Tecnologia;Monitor 27;2;1606,00;10;2890,80;202,36
+04/05/2026;PED-10721;Sudeste;Móveis;Estante;1;560,56;0;560,56;100,90
+08/10/2025;PED-10722;Sudeste;Papelaria;Papel A4 (resma);4;30,77;5;116,93;36,83
+23/04/2026;PED-10723;Sudeste;Móveis;Estante;1;561,10;10;504,99;65,65
+08/07/2025;PED-10724;Sul;Papelaria;Organizador;1;70,70;5;67,17;21,16
+25/12/2025;PED-10725;Centro-Oeste;Móveis;Estante;4;540,95;0;2163,80;389,48
+09/03/2026;PED-10726;Sudeste;Papelaria;Caderno;4;28,54;0;114,16;38,81
+21/03/2025;PED-10727;Sudeste;Tecnologia;Headset;4;303,47;15;1031,80;46,43
+31/08/2025;PED-10728;Sul;Papelaria;Caderno;8;26,92;0;215,36;73,22
+04/06/2025;PED-10729;Centro-Oeste;Papelaria;Papel A4 (resma);10;32,37;10;291,33;84,49
+11/03/2026;PED-10730;Centro-Oeste;Papelaria;Papel A4 (resma);6;32,50;10;175,50;50,90
+21/04/2025;PED-10731;Sudeste;Papelaria;Caderno;7;26,66;0;186,62;63,45
+07/01/2025;PED-10732;Nordeste;Papelaria;Caneta (caixa);8;44,37;0;354,96;120,69
+24/03/2026;PED-10733;Nordeste;Tecnologia;Teclado mecânico;1;400,21;0;400,21;48,03
+06/08/2025;PED-10734;Sul;Tecnologia;Notebook;4;4429,37;10;15945,73;1116,20
+16/01/2026;PED-10735;Nordeste;Papelaria;Papel A4 (resma);9;30,84;10;249,80;72,44
+22/01/2026;PED-10736;Sul;Papelaria;Papel A4 (resma);3;32,69;15;83,36;22,09
+19/04/2025;PED-10737;Sul;Tecnologia;Monitor 27;2;1678,36;15;2853,21;128,39
+09/12/2025;PED-10738;Sul;Papelaria;Papel A4 (resma);9;33,50;0;301,50;102,51
+01/04/2025;PED-10739;Sul;Papelaria;Caderno;12;29,32;15;299,06;79,25
+31/03/2026;PED-10740;Sudeste;Móveis;Estante;2;556,64;15;946,29;99,36
+21/06/2025;PED-10741;Centro-Oeste;Móveis;Mesa de escritório;3;1252,81;0;3758,43;676,52
+03/03/2025;PED-10742;Nordeste;Móveis;Estante;1;540,94;0;540,94;97,37
+26/07/2025;PED-10743;Centro-Oeste;Papelaria;Caderno;8;28,29;0;226,32;76,95
+09/01/2025;PED-10744;Sudeste;Móveis;Mesa de escritório;1;1295,67;15;1101,32;115,64
+31/12/2025;PED-10745;Sudeste;Papelaria;Caneta (caixa);9;44,84;5;383,38;120,76
+29/05/2026;PED-10746;Nordeste;Móveis;Mesa de escritório;2;1194,52;0;2389,04;430,03
+13/06/2025;PED-10747;Sul;Móveis;Mesa de escritório;3;1240,16;0;3720,48;669,69
+13/03/2026;PED-10748;Sudeste;Papelaria;Papel A4 (resma);3;31,51;15;80,35;21,29
+27/05/2026;PED-10749;Sudeste;Móveis;Cadeira ergonômica;2;887,49;10;1597,48;207,67
+02/06/2026;PED-10750;Sudeste;Papelaria;Caneta (caixa);2;43,94;0;87,88;29,88
+29/10/2025;PED-10751;Sudeste;Tecnologia;Monitor 27;1;1711,43;0;1711,43;205,37
+11/04/2026;PED-10752;Nordeste;Papelaria;Caneta (caixa);3;44,06;0;132,18;44,94
+31/01/2026;PED-10753;Centro-Oeste;Papelaria;Organizador;12;77,35;0;928,20;315,59
+03/05/2025;PED-10754;Sudeste;Móveis;Cadeira ergonômica;4;880,03;0;3520,12;633,62
+21/02/2026;PED-10755;Sul;Papelaria;Caneta (caixa);9;43,62;15;333,69;88,43
+14/04/2026;PED-10756;Sudeste;Móveis;Cadeira ergonômica;1;893,37;0;893,37;160,81
+18/06/2026;PED-10757;Norte;Papelaria;Caneta (caixa);3;45,67;0;137,01;46,58
+31/03/2026;PED-10758;Nordeste;Papelaria;Caneta (caixa);3;43,89;15;111,92;29,66
+26/02/2025;PED-10759;Sudeste;Papelaria;Caderno;4;26,84;0;107,36;36,50
+05/07/2025;PED-10760;Sudeste;Móveis;Cadeira ergonômica;4;865,36;0;3461,44;623,06
+21/02/2026;PED-10761;Centro-Oeste;Móveis;Cadeira ergonômica;1;874,81;0;874,81;157,47
+02/11/2025;PED-10762;Sudeste;Móveis;Cadeira ergonômica;1;873,39;5;829,72;128,61
+26/05/2026;PED-10763;Sudeste;Tecnologia;Teclado mecânico;4;427,42;10;1538,71;107,71
+11/04/2026;PED-10764;Nordeste;Tecnologia;Monitor 27;4;1602,33;0;6409,32;769,12
+18/10/2025;PED-10765;Norte;Papelaria;Caneta (caixa);9;46,64;0;419,76;142,72
+11/05/2026;PED-10766;Sudeste;Tecnologia;Notebook;4;4356,78;0;17427,12;2091,25
+17/04/2025;PED-10767;Sudeste;Tecnologia;Monitor 27;4;1675,86;15;5697,92;256,41
+08/09/2025;PED-10768;Sudeste;Papelaria;Caneta (caixa);3;42,97;0;128,91;43,83
+24/03/2026;PED-10769;Sudeste;Tecnologia;Monitor 27;1;1731,77;0;1731,77;207,81
+22/02/2026;PED-10770;Sul;Tecnologia;Monitor 27;4;1715,20;0;6860,80;823,30
+26/07/2025;PED-10771;Sudeste;Papelaria;Organizador;4;73,11;0;292,44;99,43
+16/01/2026;PED-10772;Sul;Papelaria;Organizador;9;72,36;0;651,24;221,42
+19/01/2026;PED-10773;Sudeste;Tecnologia;Monitor 27;4;1693,37;0;6773,48;812,82
+27/12/2025;PED-10774;Norte;Móveis;Cadeira ergonômica;2;856,43;0;1712,86;308,31
+05/02/2025;PED-10775;Centro-Oeste;Tecnologia;Teclado mecânico;4;428,83;0;1715,32;205,84
+28/03/2026;PED-10776;Nordeste;Tecnologia;Notebook;3;4139,46;5;11797,46;1120,76
+31/01/2025;PED-10777;Nordeste;Tecnologia;Notebook;2;4344,88;0;8689,76;1042,77
+07/04/2026;PED-10778;Sul;Tecnologia;Teclado mecânico;3;434,26;0;1302,78;156,33
+14/06/2026;PED-10779;Sudeste;Tecnologia;Headset;1;321,26;0;321,26;38,55
+12/12/2025;PED-10780;Centro-Oeste;Móveis;Estante;4;548,21;10;1973,56;256,56
+15/07/2025;PED-10781;Sul;Papelaria;Papel A4 (resma);11;32,46;0;357,06;121,40
+15/11/2025;PED-10782;Sudeste;Tecnologia;Teclado mecânico;3;429,22;0;1287,66;154,52
+18/05/2026;PED-10783;Norte;Tecnologia;Monitor 27;4;1609,94;10;5795,78;405,70
+19/04/2025;PED-10784;Nordeste;Tecnologia;Monitor 27;1;1580,62;15;1343,53;60,46
+03/07/2025;PED-10785;Sudeste;Papelaria;Caneta (caixa);3;45,96;0;137,88;46,88
+29/03/2026;PED-10786;Sul;Móveis;Estante;4;534,42;0;2137,68;384,78
+13/09/2025;PED-10787;Sudeste;Papelaria;Caneta (caixa);12;45,28;15;461,86;122,39
+22/01/2026;PED-10788;Sudeste;Tecnologia;Headset;2;324,41;0;648,82;77,86
+20/10/2025;PED-10789;Nordeste;Papelaria;Caneta (caixa);2;45,97;0;91,94;31,26
+03/05/2026;PED-10790;Sul;Tecnologia;Headset;3;313,14;0;939,42;112,73
+27/01/2026;PED-10791;Centro-Oeste;Móveis;Cadeira ergonômica;2;888,08;0;1776,16;319,71
+25/04/2025;PED-10792;Norte;Papelaria;Papel A4 (resma);5;31,37;0;156,85;53,33
+20/05/2026;PED-10793;Sudeste;Papelaria;Caneta (caixa);1;44,73;15;38,02;10,08
+02/01/2025;PED-10794;Sudeste;Papelaria;Caneta (caixa);4;42,86;0;171,44;58,29
+27/09/2025;PED-10795;Sudeste;Papelaria;Caderno;5;27,20;0;136,00;46,24
+20/06/2026;PED-10796;Nordeste;Papelaria;Caderno;10;26,66;15;226,61;60,05
+05/05/2026;PED-10797;Nordeste;Tecnologia;Monitor 27;2;1715,18;5;3258,84;309,59
+17/09/2025;PED-10798;Norte;Móveis;Estante;3;565,55;0;1696,65;305,40
+09/12/2025;PED-10799;Sul;Tecnologia;Teclado mecânico;1;413,00;15;351,05;15,80

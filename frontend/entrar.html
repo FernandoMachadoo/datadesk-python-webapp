@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Entrar · DataDesk</title>
+    <meta name="description" content="Entre ou crie sua conta no DataDesk para transformar um CSV em relatório." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="js/theme-init.js"></script>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+    <aside class="demo-banner" id="demo-banner" aria-label="Modo demonstração" hidden>
+      <div class="demo-banner__inner">
+        <p><span class="demo-banner__tag">Modo demonstração</span> Dados fictícios, somente leitura.</p>
+        <a class="btn btn--small" href="datasets.html">Voltar à demonstração</a>
+      </div>
+    </aside>
+    <div class="wrap">
+      <header class="nameplate">
+        <a class="nameplate__brand" href="index.html">DataDesk</a>
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Alternar tema"></button>
+      </header>
+
+      <main class="auth" id="main">
+        <blockquote class="reveal">Toda planilha responde a uma pergunta. <span class="marker">Descubra qual.</span></blockquote>
+
+        <section class="auth__card reveal" data-i="1">
+          <h1 class="sr-only">Entrar ou criar conta</h1>
+          <p class="auth__note" id="session-note" role="status" hidden>Sua sessão expirou. Entre novamente.</p>
+          <div class="auth__tabs" role="tablist" aria-label="Acesso">
+            <button type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="auth-panel">Entrar</button>
+            <button type="button" role="tab" id="tab-register" aria-selected="false" aria-controls="auth-panel" tabindex="-1">Criar conta</button>
+          </div>
+
+          <div id="auth-panel" role="tabpanel" aria-labelledby="tab-login">
+            <form id="auth-form" method="post" novalidate>
+              <label class="field" id="name-field" hidden>
+                Nome
+                <input name="name" autocomplete="name" maxlength="120" />
+              </label>
+              <label class="field">
+                E-mail
+                <input name="email" type="email" required autocomplete="email" maxlength="254" />
+              </label>
+              <label class="field">
+                Senha
+                <input name="password" type="password" required autocomplete="current-password" maxlength="128" />
+              </label>
+              <p class="auth__note" id="register-note" hidden>
+                Nome com 2 a 120 caracteres, senha com 8 a 128. Veja <a href="privacidade.html">o que guardamos</a>.
+              </p>
+              <p class="error" id="auth-error" role="alert" hidden></p>
+              <button class="btn btn--primary auth__button" id="auth-submit" type="submit">Entrar</button>
+            </form>
+          </div>
+          <button class="btn auth__button" type="button" data-demo>Ver relatório sem cadastro</button>
+          <p class="error" data-demo-error role="alert" hidden></p>
+        </section>
+      </main>
+
+      <footer class="colophon muted">
+        <span>Projeto de portfólio. O relatório de exemplo usa dados fictícios.</span>
+        <a href="privacidade.html">Privacidade</a>
+      </footer>
+    </div>
+    <script type="module" src="js/auth-page.js"></script>
+  </body>
+</html>

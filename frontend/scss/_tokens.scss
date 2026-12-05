@@ -1,0 +1,71 @@
+$font-serif: 'Newsreader', Georgia, serif;
+$font-sans: 'Public Sans', system-ui, sans-serif;
+$font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+$radius: 10px;
+$bp-tablet: 860px;
+$ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+// Sombra na borda direita de um bloco que rola na horizontal: a capa (local) esconde a sombra (scroll)
+// quando não há mais conteúdo daquele lado. À esquerda fica a primeira coluna fixa
+@mixin scroll-shadow($bg) {
+  background:
+    linear-gradient(to left, $bg 40%, transparent) right / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--edge), transparent) right / 16px 100% no-repeat scroll,
+    $bg;
+}
+
+// Também usado na impressão, que sai sempre no tema claro
+@mixin light-theme {
+  color-scheme: light;
+  --paper: #f6f1e7;
+  --surface: #fdfaf3;
+  --surface-2: #efe8da;
+  --ink: #15171b;
+  --ink-2: #4c4f55;
+  --ink-3: #62635f;
+  --line: #ddd4c2;
+  --field-line: #857e6d;
+  --rule: #15171b;
+  --accent: #0f5c4d;
+  --accent-ink: #0b4a3e;
+  --accent-soft: #d8e7df;
+  --marker: #ffe066;
+  --marker-ink: #15171b;
+  --danger: #a8352b;
+  --series: #1b6f5d;
+  --grid: #e7dfcf;
+  --pos: #2a78d6;
+  --neg: #e34948;
+  --shadow: 0 24px 60px -24px rgb(21 23 27 / 34%);
+  --edge: rgb(21 23 27 / 20%);
+}
+
+:root {
+  @include light-theme;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #111316;
+  --surface: #181b1f;
+  --surface-2: #21252a;
+  --ink: #f2eee5;
+  --ink-2: #c1bdb3;
+  --ink-3: #96938b;
+  --line: #2d3238;
+  --field-line: #6e757d;
+  --rule: #f2eee5;
+  --accent: #6fd0b4;
+  --accent-ink: #8bdcc4;
+  --accent-soft: #1c3b33;
+  --marker: #6b5a12;
+  --marker-ink: #fff3c4;
+  --danger: #f0897e;
+  --series: #4fb79c;
+  --grid: #272c32;
+  --pos: #3987e5;
+  --neg: #e66767;
+  --shadow: 0 24px 60px -24px rgb(0 0 0 / 80%);
+  --edge: rgb(242 238 229 / 18%);
+}

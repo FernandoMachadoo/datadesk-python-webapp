@@ -1,0 +1,28 @@
+{
+  "name": "datadesk-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "npm run build:css && node scripts/build.mjs",
+    "build:css": "sass scss/main.scss css/main.css --no-source-map --style=compressed",
+    "watch:css": "sass --watch scss/main.scss css/main.css --no-source-map",
+    "check:css": "node scripts/check-css.mjs",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.7",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "jsdom": "^31.0.1",
+    "sass": "^1.83.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

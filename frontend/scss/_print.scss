@@ -1,0 +1,154 @@
+@use 'tokens' as *;
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  // Mesmo no tema escuro o papel é claro
+  :root,
+  :root[data-theme='dark'] {
+    @include light-theme;
+    --paper: #ffffff;
+    --surface: #ffffff;
+  }
+
+  :root[data-theme='dark'] .marker {
+    color: var(--ink);
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .masthead,
+  .toc,
+  .controls,
+  .report-head .btn,
+  details.data-table,
+  .skip-link,
+  .demo-banner,
+  .wrap--foot,
+  .wake,
+  .toast,
+  .tooltip,
+  .state__actions,
+  .progress {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block;
+  }
+
+  .report-head__brand {
+    font-family: $font-serif;
+    font-size: 22px;
+  }
+
+  body {
+    display: block;
+    min-height: 0;
+  }
+
+  .page {
+    padding: 0;
+  }
+
+  .report {
+    display: block;
+    margin: 0;
+  }
+
+  .section {
+    padding-top: 28px;
+
+    > h2,
+    &__note {
+      break-after: avoid;
+    }
+  }
+
+  .findings li,
+  .figures,
+  .chart,
+  .bars li,
+  tr {
+    break-inside: avoid;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+  }
+
+  .marker {
+    background-size: 100% 82% !important;
+  }
+
+  [aria-busy='true'] > [data-content] {
+    opacity: 1;
+  }
+
+  .table-scroll,
+  .heat-scroll {
+    overflow: visible;
+    background: none;
+  }
+
+  .table-scroll tr > :first-child,
+  .heat thead td,
+  .heat tbody th {
+    position: static;
+    max-width: none;
+    background: none;
+    box-shadow: none;
+  }
+
+  table,
+  .table-scroll table {
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  thead th,
+  tbody th,
+  td {
+    padding: 3px 4px;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
+  // Nomes de coluna longos e sem espaços podem quebrar em qualquer ponto para a tabela caber na folha
+  thead th,
+  tbody th {
+    overflow-wrap: anywhere;
+  }
+
+  .tag {
+    padding: 0;
+    background: none;
+    font-size: inherit;
+    white-space: nowrap;
+  }
+
+  .bars li {
+    grid-template-columns: minmax(90px, 170px) minmax(0, 1fr) auto;
+  }
+
+  .heat {
+    min-width: 0;
+  }
+
+  .plot {
+    width: 100% !important;
+    height: auto !important;
+  }
+}

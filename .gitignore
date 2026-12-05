@@ -1,0 +1,30 @@
+# Dependências e ambientes
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Segredos e dados locais
+.env
+.env.*
+!.env.example
+instance/
+*.db
+
+# Build, testes e caches
+dist/
+coverage/
+.coverage
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+test-results/
+playwright-report/
+blob-report/
+.vercel/
+*.antes-svc
+
+# Ferramental local de desenvolvimento assistido (estado e caminhos da máquina)
+.ai/
+.claude/
+CLAUDE.md

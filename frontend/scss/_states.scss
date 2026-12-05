@@ -1,0 +1,82 @@
+@use 'tokens' as *;
+
+.skeleton-group {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+
+  .skeleton {
+    height: 20px;
+  }
+
+  &--cards {
+    grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+
+    .skeleton {
+      height: 170px;
+    }
+  }
+
+  &--figures {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+
+    .skeleton {
+      height: 76px;
+    }
+  }
+
+  &--chart .skeleton {
+    height: 280px;
+  }
+}
+
+.state {
+  margin-top: 16px;
+  padding: 24px 20px;
+  border: 1px dashed var(--field-line);
+  border-radius: $radius;
+  text-align: center;
+
+  p {
+    color: var(--ink-2);
+    font-family: $font-serif;
+    font-size: 20px;
+  }
+
+  &--error p {
+    color: var(--danger);
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 14px;
+    font-size: 14.5px;
+  }
+}
+
+[aria-busy='true'] > [data-content] {
+  opacity: 0.55;
+}
+
+.wake {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 50;
+  max-width: min(420px, calc(100% - 40px));
+  pointer-events: none;
+
+  p {
+    padding: 12px 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: $radius;
+    box-shadow: var(--shadow);
+    font-size: 14.5px;
+  }
+}

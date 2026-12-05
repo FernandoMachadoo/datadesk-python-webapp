@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Relatório · DataDesk</title>
+    <meta name="description" content="Relatório de dados gerado pelo DataDesk." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="js/theme-init.js"></script>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+    <header class="masthead">
+      <div class="masthead__inner">
+        <a class="masthead__brand" href="datasets.html">DataDesk</a>
+        <div class="masthead__actions">
+          <a href="datasets.html">Meus dados</a>
+          <button class="icon-btn" type="button" data-theme-toggle aria-label="Alternar tema"></button>
+        </div>
+      </div>
+    </header>
+    <aside class="demo-banner" id="demo-banner" aria-label="Modo demonstração" hidden>
+      <div class="demo-banner__inner">
+        <p><span class="demo-banner__tag">Modo demonstração</span> Dados fictícios, somente leitura.</p>
+        <a class="btn btn--small btn--primary" href="entrar.html?modo=cadastro"><span>Criar conta<span class="demo-banner__long"> grátis</span></span></a>
+      </div>
+    </aside>
+
+    <main class="page" id="main">
+      <div class="report">
+        <nav class="toc" aria-label="Seções do relatório" hidden>
+          <p class="eyebrow">Neste relatório</p>
+          <ol id="toc"></ol>
+        </nav>
+
+        <article id="report">
+          <header class="report-head">
+            <p class="print-only report-head__brand">DataDesk</p>
+            <p class="eyebrow" id="dateline">Relatório de dados</p>
+            <div class="report-head__row">
+              <h1 class="page__title" id="title">Carregando…</h1>
+              <button class="btn btn--small" id="print" type="button" disabled hidden>Exportar PDF</button>
+            </div>
+          </header>
+
+          <div data-state></div>
+          <div data-content hidden>
+          <dl class="figures" id="figures"></dl>
+
+          <section class="section" id="achados" data-toc="Achados" hidden>
+            <h2>Achados</h2>
+            <div data-state></div>
+            <div data-content hidden>
+              <ol class="findings" id="findings"></ol>
+            </div>
+          </section>
+
+          <section class="section" id="categorias" data-toc="Categorias" hidden>
+            <h2>Totais por categoria</h2>
+            <p class="section__note">Os doze maiores grupos, do maior para o menor.</p>
+            <div class="controls">
+              <label class="field">Agrupar por <select id="group-by"></select></label>
+              <label class="field">Valor <select id="agg-metric"></select></label>
+              <label class="field">
+                Cálculo
+                <select id="agg-op">
+                  <option value="sum">Soma</option>
+                  <option value="mean">Média</option>
+                  <option value="count">Contagem</option>
+                </select>
+              </label>
+            </div>
+            <div data-state></div>
+            <div data-content hidden>
+              <ul class="bars" id="bars"></ul>
+            </div>
+          </section>
+
+          <section class="section" id="evolucao" data-toc="Evolução" hidden>
+            <h2>Evolução mensal</h2>
+            <p class="section__note">Passe o cursor, toque ou use as setas do teclado para ler cada mês.</p>
+            <div class="controls">
+              <label class="field">Data <select id="series-date"></select></label>
+              <label class="field">Valor <select id="series-metric"></select></label>
+            </div>
+            <div data-state></div>
+            <div data-content hidden>
+              <div class="chart" id="line-chart"></div>
+              <details class="data-table">
+                <summary>Ver como tabela</summary>
+                <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela da evolução mensal"><table id="line-table"></table></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="section" id="distribuicao" data-toc="Distribuição" hidden>
+            <h2>Distribuição</h2>
+            <p class="section__note" id="hist-note"></p>
+            <div class="controls">
+              <label class="field">Coluna <select id="hist-column"></select></label>
+            </div>
+            <div data-state></div>
+            <div data-content hidden>
+              <div class="chart" id="histogram"></div>
+              <details class="data-table">
+                <summary>Ver como tabela</summary>
+                <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela da distribuição"><table id="hist-table"></table></div>
+              </details>
+            </div>
+          </section>
+
+          <section class="section" id="correlacoes" data-toc="Correlações" hidden>
+            <h2>Correlações</h2>
+            <p class="section__note">Azul indica colunas que sobem juntas; vermelho, que andam em sentidos opostos.</p>
+            <div data-state></div>
+            <div data-content hidden>
+              <div class="heat-scroll" id="heat" tabindex="0" role="region" aria-label="Mapa de correlações"></div>
+            </div>
+          </section>
+
+          <section class="section" id="colunas" data-toc="Colunas" hidden>
+            <h2>Colunas</h2>
+            <p class="section__note">O que foi entendido em cada coluna do arquivo.</p>
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de colunas">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Coluna</th>
+                    <th scope="col">Tipo</th>
+                    <th scope="col" class="num">Vazios</th>
+                    <th scope="col" class="num">Únicos</th>
+                    <th scope="col">Resumo</th>
+                  </tr>
+                </thead>
+                <tbody id="columns"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="section" id="amostra" data-toc="Amostra" hidden>
+            <h2>Primeiras linhas</h2>
+            <p class="section__note">Como os dados ficaram depois de lidos.</p>
+            <div data-state></div>
+            <div data-content hidden>
+              <div class="table-scroll" tabindex="0" role="region" aria-label="Primeiras linhas do arquivo"><table id="preview"></table></div>
+            </div>
+          </section>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <div class="wrap wrap--foot">
+      <footer class="colophon muted">
+        <span>Projeto de portfólio. O relatório de exemplo usa dados fictícios.</span>
+        <a href="privacidade.html">Privacidade</a>
+      </footer>
+    </div>
+    <script type="module" src="js/dataset-page.js"></script>
+  </body>
+</html>

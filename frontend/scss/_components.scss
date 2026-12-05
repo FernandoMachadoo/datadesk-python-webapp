@@ -1,0 +1,451 @@
+@use 'tokens' as *;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 140ms ease,
+    background 140ms ease,
+    border-color 140ms ease;
+
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    border-color: var(--ink-3);
+  }
+
+  &:active:not(:disabled, [aria-disabled='true']) {
+    transform: scale(0.97);
+  }
+
+  &:disabled,
+  &[aria-disabled='true'] {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  &--primary {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--paper);
+
+    &:hover:not(:disabled, [aria-disabled='true']) {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--paper);
+    }
+  }
+
+  &--danger {
+    border-color: var(--danger);
+    color: var(--danger);
+
+    &:hover:not(:disabled, [aria-disabled='true']) {
+      border-color: var(--danger);
+      background: var(--surface-2);
+    }
+  }
+
+  &--danger-solid {
+    background: var(--danger);
+    border-color: var(--danger);
+    color: var(--paper);
+  }
+
+  &--small {
+    padding: 6px 13px;
+    font-size: 14px;
+  }
+
+  &--link {
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    color: var(--ink-3);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+
+    &:hover:not(:disabled, [aria-disabled='true']) {
+      color: var(--danger);
+    }
+  }
+}
+
+.icon-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--ink-2);
+  cursor: pointer;
+
+  &:hover {
+    border-color: var(--line);
+    color: var(--ink);
+  }
+}
+
+.field {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 600;
+
+  input,
+  select {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px 12px;
+    background: var(--surface);
+    border: 1px solid var(--field-line);
+    border-radius: $radius;
+    font-size: 16px;
+    font-weight: 400;
+    transition:
+      border-color 140ms ease,
+      box-shadow 140ms ease;
+
+    &:focus {
+      border-color: var(--accent);
+      // Transparente, e não "none": em cores forçadas o halo some e o contorno aparece
+      outline: 2px solid transparent;
+      box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 16%, transparent);
+    }
+
+    &[aria-invalid='true'] {
+      border-color: var(--danger);
+    }
+  }
+
+  select {
+    appearance: none;
+    padding-right: 36px;
+    background-image:
+      linear-gradient(45deg, transparent 50%, var(--ink-3) 50%),
+      linear-gradient(135deg, var(--ink-3) 50%, transparent 50%);
+    background-position:
+      right 18px center,
+      right 13px center;
+    background-size: 5px 5px;
+    background-repeat: no-repeat;
+
+    &:disabled {
+      opacity: 0.6;
+    }
+
+    @media (forced-colors: active) {
+      appearance: auto;
+      background-image: none;
+    }
+  }
+}
+
+.error {
+  color: var(--danger);
+  font-size: 15px;
+}
+
+.muted {
+  color: var(--ink-3);
+}
+
+.mono {
+  font-family: $font-mono;
+  font-size: 0.92em;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.eyebrow {
+  color: var(--ink-3);
+  font-family: $font-mono;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.marker {
+  margin: 0 -0.08em;
+  padding: 0 0.12em;
+  background-image: linear-gradient(var(--marker), var(--marker));
+  background-repeat: no-repeat;
+  background-position: 0 88%;
+  background-size: 100% 82%;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  color: inherit;
+}
+
+.js .marker {
+  background-size: 0% 82%;
+  transition: background-size 900ms $ease;
+  transition-delay: 420ms;
+}
+
+.js .is-visible .marker,
+.js .marker.is-visible {
+  background-size: 100% 82%;
+}
+
+[data-theme='dark'] .marker {
+  color: var(--marker-ink);
+}
+
+.tag {
+  padding: 1px 8px;
+  background: var(--accent-soft);
+  border-radius: 999px;
+  color: var(--accent-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.table-scroll {
+  @include scroll-shadow(var(--surface));
+
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: $radius;
+
+  table {
+    // Bordas separadas acompanham a coluna fixa durante a rolagem
+    border-collapse: separate;
+    border-spacing: 0;
+    // Altura de linha inteira: com fração, as bordas da coluna fixa somem em algumas linhas
+    line-height: 22px;
+  }
+
+  tr > :first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    max-width: 45vw;
+    overflow: hidden;
+    background: var(--surface);
+    text-overflow: ellipsis;
+  }
+
+  tbody tr:hover > :first-child {
+    background: var(--surface-2);
+  }
+
+  // A coluna fixa cobre a sombra da esquerda: onde há suporte, ela mesma projeta a sombra
+  @supports (animation-timeline: scroll()) {
+    tr > :first-child {
+      animation: edge-in linear both;
+      animation-timeline: scroll(nearest inline);
+      animation-range: 0 24px;
+    }
+  }
+}
+
+@keyframes edge-in {
+  from {
+    box-shadow: 8px 0 8px -8px transparent;
+  }
+  to {
+    box-shadow: 8px 0 8px -8px var(--edge);
+  }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+}
+
+thead th,
+tbody th {
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-3);
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+}
+
+td {
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+tbody th {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+tbody tr:last-child th,
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+tbody tr {
+  transition: background 120ms ease;
+
+  &:hover {
+    background: var(--surface-2);
+  }
+}
+
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface-2);
+  border-radius: $radius;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--ink) 7%, transparent), transparent);
+    animation: shimmer 1.5s infinite;
+  }
+}
+
+.tooltip {
+  position: absolute;
+  z-index: 5;
+  display: none;
+  padding: 6px 10px;
+  background: var(--ink);
+  border-radius: 8px;
+  color: var(--paper);
+  font-size: 13px;
+  line-height: 1.35;
+  white-space: nowrap;
+  pointer-events: none;
+
+  &.is-visible {
+    display: block;
+  }
+
+  strong {
+    display: block;
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.toast {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 40;
+  padding: 11px 16px;
+  background: var(--ink);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  color: var(--paper);
+  font-size: 14.5px;
+  animation: toast-in 320ms $ease both;
+}
+
+.progress {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: color-mix(in srgb, var(--paper) 86%, transparent);
+  backdrop-filter: blur(6px);
+
+  &__card {
+    width: min(420px, 100%);
+    padding: 26px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    animation: toast-in 320ms $ease both;
+  }
+
+  h2 {
+    margin-bottom: 14px;
+    font-size: 24px;
+  }
+
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
+    color: var(--ink-3);
+    transition: color 200ms ease;
+
+    &::before {
+      content: '';
+      flex-shrink: 0;
+      width: 9px;
+      height: 9px;
+      border: 2px solid var(--line);
+      border-radius: 50%;
+      transition:
+        background 200ms ease,
+        border-color 200ms ease;
+    }
+
+    &.is-active {
+      color: var(--ink);
+
+      &::before {
+        border-color: var(--accent);
+        animation: pulse 900ms ease infinite alternate;
+      }
+    }
+
+    &.is-done {
+      color: var(--ink);
+
+      &::before {
+        background: var(--accent);
+        border-color: var(--accent);
+      }
+    }
+  }
+}
+
+@keyframes shimmer {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+}
+
+@keyframes pulse {
+  to {
+    transform: scale(1.35);
+  }
+}
