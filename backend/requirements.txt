@@ -6,4 +6,4 @@ psycopg2-binary==2.9.9
 numpy==2.5.5
 pandas==2.2.3
 pyjwt==2.15.1
-gunicorn==23.0.0
+gunicorn==27.0.1
