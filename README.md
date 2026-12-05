@@ -2,10 +2,10 @@
 
 Envie um CSV e receba um relatório escrito: o produto encontra o que concentra, o que cresce e o que merece revisão, e explica em frases prontas para ler.
 
-[![CI](https://github.com/<USUARIO>/<REPO>/actions/workflows/ci.yml/badge.svg)](https://github.com/<USUARIO>/<REPO>/actions/workflows/ci.yml)
+[![CI](https://github.com/FernandoMachadoo/datadesk-python-webapp/actions/workflows/ci.yml/badge.svg)](https://github.com/FernandoMachadoo/datadesk-python-webapp/actions/workflows/ci.yml)
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](LICENSE)
 
-**Demo:** <URL-DEMO> · **API:** <URL-API>
+**Demo:** [datadesk-python-webapp.vercel.app](https://datadesk-python-webapp.vercel.app) · **API:** [datadesk-nh16.onrender.com](https://datadesk-nh16.onrender.com)
 
 **Stack:** Python 3.12, Flask, pandas, SQLAlchemy · HTML, SCSS, JavaScript sem frameworks, gráficos em SVG · PostgreSQL (SQLite em desenvolvimento)
 
@@ -158,8 +158,8 @@ O deploy é dividido em três partes: banco no Neon, API no Render e frontend es
 | Parte | Serviço | Passos |
 |---|---|---|
 | Banco | [Neon](https://neon.tech) | Crie um projeto e copie a connection string (`postgresql://...?sslmode=require`) |
-| API | [Render](https://render.com) | New → Blueprint, aponte para este repositório (usa `render.yaml`). Preencha `DATABASE_URL` e `FRONTEND_ORIGINS` com a URL do frontend, por exemplo `<URL-DEMO>` |
-| Frontend | [Vercel](https://vercel.com) | Importe o repositório com **Root Directory** `frontend`. Defina `API_URL` com `<URL-API>` (sem barra no final) |
+| API | [Render](https://render.com) | New → Blueprint, aponte para este repositório (usa `render.yaml`). Preencha `DATABASE_URL` e `FRONTEND_ORIGINS` com a URL do frontend, por exemplo [datadesk-python-webapp.vercel.app](https://datadesk-python-webapp.vercel.app) |
+| Frontend | [Vercel](https://vercel.com) | Importe o repositório com **Root Directory** `frontend`. Defina `API_URL` com [datadesk-nh16.onrender.com](https://datadesk-nh16.onrender.com) (sem barra no final) |
 
 O `render.yaml` gera o `JWT_SECRET` automaticamente. No plano gratuito do Render a aplicação hiberna após 15 minutos sem acesso, então a primeira requisição pode levar cerca de um minuto.
 
